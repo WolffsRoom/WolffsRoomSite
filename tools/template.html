@@ -1159,25 +1159,21 @@ class Component extends DCLogic {
   }
   refreshPollCountdowns();
   setInterval(refreshPollCountdowns, 30000);
-  // The newest started poll remains accessible after closing so visitors
-  // can open its original post and see the official results. Future polls
-  // do not appear before their opening time.
+  // Show the newest active poll only; closed polls remain in the Journal.
   function refreshActivePollButton() {
     var now = Date.now(), latestBtn = null, latestTime = -Infinity;
     document.querySelectorAll('[data-wr-open-poll]').forEach(function (btn) {
       var from = Date.parse(btn.getAttribute('data-poll-start'));
+      var end = Date.parse(btn.getAttribute('data-poll-end'));
       btn.hidden = true;
-      if (Number.isFinite(from) && from <= now && from > latestTime) {
+      if (Number.isFinite(from) && Number.isFinite(end) &&
+          from <= now && now < end && from > latestTime) {
         latestBtn = btn; latestTime = from;
       }
     });
     if (!latestBtn) return;
-    var end = Date.parse(latestBtn.getAttribute('data-poll-end'));
-    var closed = Number.isFinite(end) && now >= end;
     var en = document.documentElement.lang === 'en';
-    var label = closed
-      ? (en ? 'View poll results' : 'Ver resultado da enquete')
-      : (en ? 'Vote in the active poll' : 'Votar na enquete aberta');
+    var label = en ? 'Vote in the active poll' : 'Votar na enquete aberta';
     latestBtn.setAttribute('aria-label', label);
     latestBtn.setAttribute('title', label);
     latestBtn.hidden = false;

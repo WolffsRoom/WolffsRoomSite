@@ -17,8 +17,9 @@ class ActivePollShortcutTests(unittest.TestCase):
         self.assertIn('.wr-vitabtn{position:fixed;bottom:92px',source)
         self.assertIn('.wr-poll-float[hidden]{display:none!important}',source)
         self.assertIn('refreshActivePollButton()',source)
-        self.assertIn('from <= now && from > latestTime',source)
-        self.assertIn('View poll results',source)
+        self.assertIn('from <= now && now < end && from > latestTime',source)
+        self.assertNotIn('View poll results',source)
+        self.assertIn('Vote in the active poll',source)
         self.assertIn('@keyframes wr-poll-shake',source)
         self.assertIn('@keyframes wr-poll-paper',source)
 
