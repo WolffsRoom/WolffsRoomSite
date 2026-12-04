@@ -45,6 +45,26 @@ downloads:
     arquivo: re4gc.zip
     tamanho: 2511645092
     instrucoes: https://github.com/mgdldev-droid/RE4-PSVITA
+  - tipo: dados
+    nome: "Textures - Basic"
+    url: https://drive.google.com/file/d/1WmoWrw_Jg5TF9EQ_a02uklTKt72aTNIb/view?usp=sharing
+    arquivo: Textures-1-Basic.zip
+    tamanho: 61286717
+  - tipo: dados
+    nome: "Textures - Medium"
+    url: https://drive.google.com/file/d/1uEJe7qyAT0nqUzHVzaGQyobJ-hhaNdSP/view?usp=sharing
+    arquivo: Textures-2-Medium.zip
+    tamanho: 176904256
+  - tipo: dados
+    nome: "Textures - High"
+    url: https://drive.google.com/file/d/1wM3vnIybky_oDAhngM15NUk-EtYN_6P1/view?usp=sharing
+    arquivo: Textures-3-High.zip
+    tamanho: 275105523
+  - tipo: dados
+    nome: "Textures - Complete"
+    url: https://drive.google.com/file/d/1QB-NYA7lNoNpO00jKvz29TktYPL4ynNQ/view?usp=sharing
+    arquivo: Textures-4-Complete.zip
+    tamanho: 357714309
 ---
 
 **Correção:** o link anterior apontava para o VitaTrophy. O VPK foi substituído pelo pacote correto de Resident Evil 4 (RE4GC0001), validado pelo param.sfo. Se você instalou o VitaTrophy por engano, remova apenas esse aplicativo e instale o VPK corrigido. Os dados do RE4 não precisam ser baixados novamente se já estiverem instalados.
@@ -74,5 +94,7 @@ Os assets foram montados utilizando o **[QuickLive](https://quicklive.lezergan.c
 ## Instalação
 
 Baixe o VPK nesta página. Para instalar os dados, abra a Wolff's Store no seu PS Vita e selecione Download Data. O aplicativo extrai os arquivos em `ux0:data/re4gc/`. Reserve espaço suficiente no cartão e consulte as instruções do port original. Os downloads de dados e texturas são oferecidos pela interface da Store, não diretamente nesta página.
+
+Texturas opcionais: escolha apenas um nível (Basic, Medium, High ou Complete). Feche o jogo antes de instalar ou trocar as texturas.
 
 Aproveitem!

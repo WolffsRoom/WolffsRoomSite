@@ -45,4 +45,6 @@ The assets were assembled using **[QuickLive](https://quicklive.lezergan.com/)**
 
 Download the VPK on this page. To install the game data, open Wolff's Store on your PS Vita and select Download Data. The app extracts the files to `ux0:data/re4gc/`. Make sure your memory card has enough free space and follow the original port's instructions. Data and texture downloads are offered through the Store interface rather than directly on this page.
 
+Optional textures: choose only one level (Basic, Medium, High or Complete). Close the game before installing or switching textures.
+
 Enjoy!
