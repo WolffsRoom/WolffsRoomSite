@@ -1,0 +1,59 @@
+---
+titulo: "Resident Evil 4 - Manual + New Live Area Assets"
+categoria: ports
+grupo: Outras equipes
+autor: "mgdldev-droid (Catchuru Preto)"
+autor_url: https://github.com/mgdldev-droid
+data: "2026-12-03 23:55"
+tag: "Port · PS Vita · LiveArea"
+status: "Disponível"
+novidade: Release
+resumo: "Novos assets da LiveArea e manual digital adaptado para o port de Resident Evil 4 no PS Vita."
+capa: capa.png
+ficha:
+  Port original: "mgdldev-droid (Catchuru Preto)"
+  Adaptação da LiveArea e manual: "Wolff's Room"
+  Plataforma: PS Vita
+  Manual: 10 páginas em inglês
+links:
+  Download VPK (nova arte e manual): https://drive.google.com/file/d/1uiniPEMJqiKQTt_mcCIsRfyORouoKxeN/view?usp=sharing
+  Download Data: https://drive.google.com/file/d/1n4E5n4d0fA-9Ofl7adriOgzUyti9tTF/view?usp=sharing
+fontes:
+  GitHub do port original: https://github.com/mgdldev-droid/RE4-PSVITA
+  QuickLive: https://quicklive.lezergan.com/
+  Arte bg0: https://www.resetera.com/threads/im-ready-for-the-resident-evil-4-remake.129611/
+  Arte pic0: https://bgeek.eu/wp-content/uploads/2023/03/Resident-Evil-4-Screen-07-1024x576.png
+  Manual oficial PS4 (Capcom): https://game.capcom.com/manual/bio4/manual/en/ps4/10.html
+downloads:
+  - tipo: vpk
+    nome: "Resident Evil 4 - New LiveArea + Manual"
+    url: https://drive.google.com/file/d/1uiniPEMJqiKQTt_mcCIsRfyORouoKxeN/view?usp=sharing
+    precisa_dados: true
+    instrucoes: https://github.com/mgdldev-droid/RE4-PSVITA
+---
+
+E aí, pessoal! Wolff aqui!
+
+Preparei uma nova apresentação para o port de **Resident Evil 4 no PS Vita**, com assets personalizados da LiveArea e um manual digital de 10 páginas, adaptado do manual oficial da versão de PS4.
+
+## O que está incluído
+
+- Novos assets da LiveArea, incluindo as artes bg0 e pic0.
+- Botão de inicialização personalizado.
+- Manual digital em inglês, adaptado para o visualizador de manuais do PS Vita.
+
+Esta publicação é uma personalização visual e não uma nova versão do código do port.
+
+## Créditos
+
+O port original foi desenvolvido por **[mgdldev-droid (Catchuru Preto)](https://github.com/mgdldev-droid)**. Todo o crédito pelo desenvolvimento do port pertence a ele. Apoie o desenvolvedor original e acompanhe o projeto no [GitHub](https://github.com/mgdldev-droid/RE4-PSVITA)!
+
+Os assets foram montados utilizando o **[QuickLive](https://quicklive.lezergan.com/)**. Apoie também o desenvolvedor dessa ferramenta.
+
+- [Arte bg0 (ResetEra)](https://www.resetera.com/threads/im-ready-for-the-resident-evil-4-remake.129611/)
+- [Arte pic0 (BGeek)](https://bgeek.eu/wp-content/uploads/2023/03/Resident-Evil-4-Screen-07-1024x576.png)
+- [Manual oficial de PS4 (Capcom)](https://game.capcom.com/manual/bio4/manual/en/ps4/10.html)
+
+Use os links de download acima e consulte as instruções do projeto original para a instalação dos dados.
+
+Aproveitem!
