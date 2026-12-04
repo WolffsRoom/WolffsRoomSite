@@ -41,6 +41,8 @@ The assets were assembled using **[QuickLive](https://quicklive.lezergan.com/)**
 - [pic0 artwork (BGeek)](https://bgeek.eu/wp-content/uploads/2023/03/Resident-Evil-4-Screen-07-1024x576.png)
 - [Official PS4 manual (Capcom)](https://game.capcom.com/manual/bio4/manual/en/ps4/10.html)
 
-Use the download links above and refer to the original project's instructions for installing the game data.
+## Installation
+
+In Wolff's Store, install the VPK and select Download Data. The app downloads re4gc.zip and automatically extracts the files to `ux0:data/re4gc/`. For manual installation, extract the ZIP to `ux0:data/`, keeping the re4gc folder. Allow at least 7.6 GB of free space for automatic installation and refer to the original port's instructions.
 
 Enjoy!

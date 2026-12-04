@@ -37,6 +37,12 @@ downloads:
     url: https://drive.google.com/file/d/1uiniPEMJqiKQTt_mcCIsRfyORouoKxeN/view?usp=sharing
     precisa_dados: true
     instrucoes: https://github.com/mgdldev-droid/RE4-PSVITA
+  - tipo: dados
+    nome: "Resident Evil 4 - Data"
+    url: https://drive.google.com/file/d/1n4E5nN4d0fA-9Ofl7adriOgzUyti9tTF/view?usp=sharing
+    arquivo: re4gc.zip
+    tamanho: 2511645092
+    instrucoes: https://github.com/mgdldev-droid/RE4-PSVITA
 ---
 
 E aí, pessoal! Wolff aqui!
@@ -61,6 +67,8 @@ Os assets foram montados utilizando o **[QuickLive](https://quicklive.lezergan.c
 - [Arte pic0 (BGeek)](https://bgeek.eu/wp-content/uploads/2023/03/Resident-Evil-4-Screen-07-1024x576.png)
 - [Manual oficial de PS4 (Capcom)](https://game.capcom.com/manual/bio4/manual/en/ps4/10.html)
 
-Use os links de download acima e consulte as instruções do projeto original para a instalação dos dados.
+## Instalação
+
+Na Wolff's Store, instale o VPK e selecione Download Data. O aplicativo baixa re4gc.zip e extrai os arquivos automaticamente em `ux0:data/re4gc/`. Para instalação manual, extraia o ZIP em `ux0:data/`, mantendo a pasta re4gc. Reserve pelo menos 7,6 GB livres para o fluxo automático e consulte as instruções do port original.
 
 Aproveitem!
