@@ -10,6 +10,13 @@ status: "Disponível"
 novidade: Release
 resumo: "Novos assets da LiveArea e manual digital adaptado para o port de Resident Evil 4 no PS Vita."
 capa: capa.png
+capturas:
+  - captura-1.png
+  - captura-2.png
+  - captura-3.png
+  - captura-4.png
+  - captura-5.png
+  - captura-6.png
 ficha:
   Port original: "mgdldev-droid (Catchuru Preto)"
   Adaptação da LiveArea e manual: "Wolff's Room"
