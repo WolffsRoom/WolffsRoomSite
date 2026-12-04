@@ -666,6 +666,9 @@ def vita_modal():
         '<p style="margin: 0; color: #a8a8a8; text-align: center">'
         + T2('O app leva o site para o Vita: baixa e instala ports, traduções e plugins, e se atualiza sozinho.',
              'The app brings the site to your Vita: it downloads and installs ports, translations and plugins, and updates itself.') + '</p>\n'
+        '<p class="dc-if" data-if="vitaFiles" style="margin:0;text-align:center;color:#ffffff">'
+        + T2('Baixe e instale os dados e as texturas pela Wolff&#39;s Store no seu PS Vita. Estes downloads não estão disponíveis diretamente nesta página.',
+             'Download and install the data and textures through Wolff&#39;s Store on your PS Vita. These downloads are not available directly on this page.') + '</p>\n'
         '<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px">\n'
         f'<a class="wr-btn" href="{e(STORE_VPK_URL)}" target="_blank" rel="noopener" style="{btn}; border: 4px solid #ffffff; background: #ffffff; color: #0b0b0b; box-shadow: 4px 4px 0 #4a4a4a">'
         + T2('Baixar VPK', 'Download VPK') + '</a>\n'
@@ -780,7 +783,11 @@ def article(p0, lang):
             youtube_download = p['slug'] == 'youtube-on-vita' and lab in ('YouTube', 'YouTube Lite')
             st = ('background: #ffffff; color: #0b0b0b; border: 4px solid #ffffff'
                   if i == 0 else 'background: #0b0b0b; color: #ffffff; border: 4px solid #8a8a8a')
-            if p['slug'] == 'youtube-on-vita' and url.rstrip('/') == 'https://wolffsroom.github.io/WolffsRoomSite':
+            if url in ('#store-data', '#store-textures'):
+                download_links += (f'<button class="wr-btn" type="button" data-act="openVitaFiles" data-hover="hov" '
+                                   f'style="min-height:48px;box-sizing:border-box;padding:12px 14px;{st};text-align:center;'
+                                   f'{DF}font-size:16px;line-height:1.6;text-transform:uppercase;cursor:pointer">{e(lab)}</button>\n')
+            elif p['slug'] == 'youtube-on-vita' and url.rstrip('/') == 'https://wolffsroom.github.io/WolffsRoomSite':
                 # Store-exclusive builds must open the existing Store installation modal,
                 # not navigate to the home page or expose the YouTube VPK directly.
                 download_links += (f'<button class="wr-btn" type="button" data-act="openVita" data-hover="hov" '

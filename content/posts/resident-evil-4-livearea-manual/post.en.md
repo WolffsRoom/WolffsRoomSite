@@ -10,7 +10,8 @@ ficha:
   Manual: 10 pages in English
 links:
   Download VPK (new artwork and manual): https://github.com/WolffsRoom/WolffsRoomSite/releases/download/resident-evil-4-livearea-v1.0.2/ResidentEvil4-v1.0.2-LiveAreaWolff.vpk
-  Download Data: https://drive.google.com/file/d/1n4E5n4d0fA-9Ofl7adriOgzUyti9tTF/view?usp=sharing
+  Download Data: "#store-data"
+  Textures: "#store-textures"
 fontes:
   Original port GitHub: https://github.com/mgdldev-droid/RE4-PSVITA
   QuickLive: https://quicklive.lezergan.com/
@@ -42,6 +43,6 @@ The assets were assembled using **[QuickLive](https://quicklive.lezergan.com/)**
 
 ## Installation
 
-In Wolff's Store, install the VPK and select Download Data. The app downloads re4gc.zip and automatically extracts the files to `ux0:data/re4gc/`. For manual installation, extract the ZIP to `ux0:data/`, keeping the re4gc folder. Allow at least 7.6 GB of free space for automatic installation and refer to the original port's instructions.
+Download the VPK on this page. To install the game data, open Wolff's Store on your PS Vita and select Download Data. The app extracts the files to `ux0:data/re4gc/`. Make sure your memory card has enough free space and follow the original port's instructions. Data and texture downloads are offered through the Store interface rather than directly on this page.
 
 Enjoy!

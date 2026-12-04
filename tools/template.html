@@ -593,7 +593,7 @@ class Component extends DCLogic {
         if (!self.state.started && !ev.repeat && !ev.ctrlKey && !ev.metaKey && !ev.altKey) { self.start(); return; }
         if (ev.key === 'Escape' && self.state.vitaOpen) {
           self.beep('back');
-          self.setState({ vitaOpen: false, qrOpen: false });
+          self.setState({ vitaOpen: false, vitaFiles: false, qrOpen: false });
           clearStoreDownloadLink();
         }
       });
@@ -895,13 +895,15 @@ class Component extends DCLogic {
         if (typeof refreshActivePollButton === 'function') refreshActivePollButton();
       },
       vitaOpen: !!st.vitaOpen,
+      vitaFiles: !!st.vitaFiles,
       qrOpen: !!st.qrOpen,
       vitaLabel: en ? "Wolff's Store for PS Vita" : "Wolff's Store para PS Vita",
       closeLabel: en ? 'Close' : 'Fechar',
-      openVita: function () { self.beep('open'); self.setState({ vitaOpen: true, qrOpen: false, sndMenu: false }); },
+      openVita: function () { self.beep('open'); self.setState({ vitaOpen: true, vitaFiles: false, qrOpen: false, sndMenu: false }); },
+      openVitaFiles: function () { self.beep('open'); self.setState({ vitaOpen: true, vitaFiles: true, qrOpen: false, sndMenu: false }); },
       closeVita: function () {
         self.beep('back');
-        self.setState({ vitaOpen: false, qrOpen: false });
+        self.setState({ vitaOpen: false, vitaFiles: false, qrOpen: false });
         clearStoreDownloadLink();
       },
       toggleQr: function () { self.beep('tick', true); self.setState({ qrOpen: !st.qrOpen }); },
