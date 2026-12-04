@@ -28,9 +28,6 @@ links:
 fontes:
   GitHub do port original: https://github.com/mgdldev-droid/RE4-PSVITA
   QuickLive: https://quicklive.lezergan.com/
-  Arte bg0: https://www.resetera.com/threads/im-ready-for-the-resident-evil-4-remake.129611/
-  Arte pic0: https://bgeek.eu/wp-content/uploads/2023/03/Resident-Evil-4-Screen-07-1024x576.png
-  Manual oficial PS4 (Capcom): https://game.capcom.com/manual/bio4/manual/en/ps4/10.html
 downloads:
   - tipo: vpk
     nome: "Resident Evil 4 - New LiveArea + Manual"

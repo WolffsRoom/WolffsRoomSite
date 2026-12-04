@@ -14,9 +14,6 @@ links:
 fontes:
   Original port GitHub: https://github.com/mgdldev-droid/RE4-PSVITA
   QuickLive: https://quicklive.lezergan.com/
-  bg0 artwork: https://www.resetera.com/threads/im-ready-for-the-resident-evil-4-remake.129611/
-  pic0 artwork: https://bgeek.eu/wp-content/uploads/2023/03/Resident-Evil-4-Screen-07-1024x576.png
-  Official PS4 manual (Capcom): https://game.capcom.com/manual/bio4/manual/en/ps4/10.html
 ---
 
 **Correction:** the previous link pointed to VitaTrophy. It has been replaced with the correct Resident Evil 4 VPK (RE4GC0001), verified against its param.sfo. If you accidentally installed VitaTrophy, remove only that app and install the corrected VPK. You do not need to download the RE4 data again if it is already installed.
