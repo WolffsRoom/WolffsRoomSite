@@ -23,7 +23,7 @@ ficha:
   Plataforma: PS Vita
   Manual: 10 páginas em inglês
 links:
-  Download VPK (nova arte e manual): https://drive.google.com/file/d/1uiniPEMJqiKQTt_mcCIsRfyORouoKxeN/view?usp=sharing
+  Download VPK (nova arte e manual): https://github.com/WolffsRoom/WolffsRoomSite/releases/download/resident-evil-4-livearea-v1.0.2/ResidentEvil4-v1.0.2-LiveAreaWolff.vpk
   Download Data: https://drive.google.com/file/d/1n4E5n4d0fA-9Ofl7adriOgzUyti9tTF/view?usp=sharing
 fontes:
   GitHub do port original: https://github.com/mgdldev-droid/RE4-PSVITA
@@ -34,7 +34,11 @@ fontes:
 downloads:
   - tipo: vpk
     nome: "Resident Evil 4 - New LiveArea + Manual"
-    url: https://drive.google.com/file/d/1uiniPEMJqiKQTt_mcCIsRfyORouoKxeN/view?usp=sharing
+    url: https://github.com/WolffsRoom/WolffsRoomSite/releases/download/resident-evil-4-livearea-v1.0.2/ResidentEvil4-v1.0.2-LiveAreaWolff.vpk
+    arquivo: ResidentEvil4-v1.0.2-LiveAreaWolff.vpk
+    tamanho: 41186665
+    titleid: RE4GC0001
+    versao: "1.0.2"
     precisa_dados: true
     instrucoes: https://github.com/mgdldev-droid/RE4-PSVITA
   - tipo: dados
@@ -44,6 +48,8 @@ downloads:
     tamanho: 2511645092
     instrucoes: https://github.com/mgdldev-droid/RE4-PSVITA
 ---
+
+**Correção:** o link anterior apontava para o VitaTrophy. O VPK foi substituído pelo pacote correto de Resident Evil 4 (RE4GC0001), validado pelo param.sfo. Se você instalou o VitaTrophy por engano, remova apenas esse aplicativo e instale o VPK corrigido. Os dados do RE4 não precisam ser baixados novamente se já estiverem instalados.
 
 E aí, pessoal! Wolff aqui!
 
