@@ -5,7 +5,7 @@ status: "Available"
 resumo: "New LiveArea assets and an adapted digital manual for the Resident Evil 4 PS Vita port."
 ficha:
   Original port: "mgdldev-droid (Catchuru Preto)"
-  LiveArea and manual adaptation: "Wolff's Room"
+  Live area fix: "Wolff's Room"
   Platform: PS Vita
   Manual: 10 pages in English
 links:

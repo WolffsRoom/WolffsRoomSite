@@ -19,7 +19,7 @@ capturas:
   - captura-6.png
 ficha:
   Port original: "mgdldev-droid (Catchuru Preto)"
-  Adaptação da LiveArea e manual: "Wolff's Room"
+  Ajuste Live Area: "Wolff's Room"
   Plataforma: PS Vita
   Manual: 10 páginas em inglês
 links:
