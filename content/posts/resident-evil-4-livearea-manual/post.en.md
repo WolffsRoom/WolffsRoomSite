@@ -1,10 +1,10 @@
 ---
-titulo: "Resident Evil 4 - Manual + New Live Area Assets"
+titulo: "Resident Evil 4 - DE (Manual + New Live Area)"
 tag: "Port · PS Vita · LiveArea"
 status: "Available"
 resumo: "New LiveArea assets and an adapted digital manual for the Resident Evil 4 PS Vita port."
 ficha:
-  Original port: "mgdldev-droid (Catchuru Preto)"
+  Original port: "Catchuru Preto"
   Live area fix: "Wolff's Room"
   Platform: PS Vita
   Manual: 10 pages in English
@@ -33,7 +33,7 @@ This release is a visual customization, not a new version of the port's code.
 
 ## Credits
 
-**Port by [mgdldev-droid (Catchuru Preto)](https://github.com/mgdldev-droid).** All credit for developing the port goes to him. Please support the original developer and follow the project on [GitHub](https://github.com/mgdldev-droid/RE4-PSVITA)!
+**Port by [Catchuru Preto](https://github.com/mgdldev-droid).** All credit for developing the port goes to him. Please support the original developer and follow the project on [GitHub](https://github.com/mgdldev-droid/RE4-PSVITA)!
 
 The assets were assembled using **[QuickLive](https://quicklive.lezergan.com/)**. Please support the developer behind this tool as well.
 
