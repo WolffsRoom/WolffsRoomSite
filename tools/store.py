@@ -380,6 +380,47 @@ def write_store(posts, order, feat, groups, out_dir):
     with open(os.path.join(out_dir, 'store-v105.json'), 'w', encoding='utf-8') as f:
         json.dump(v105, f, ensure_ascii=False, separators=(',', ':'))
 
+    # v1.1.5: versioned RE4 multipart installer. Legacy catalogs remain unchanged.
+    v115 = copy.deepcopy(v105)
+    slug = 'resident-evil-4-livearea-manual'
+    re4 = next((it for it in v115['posts'] if it['slug'] == slug), None)
+    if re4 and slug in posts:
+        path = os.path.join(posts[slug]['folder'], 're4-install.json')
+        if os.path.isfile(path):
+            with open(path, 'rb') as f:
+                raw = f.read()
+            manifest = json.loads(raw)
+            pak, extras, textures = manifest['data_pak'], manifest['extras'], manifest['textures']
+            assert manifest['game'] == 'RE4GC0001'
+            assert [part['index'] for part in pak['parts']] == list(range(1, 7))
+            assert sum(part['part_bytes'] for part in pak['parts']) == pak['bytes']
+            digest = hashlib.sha256(raw).hexdigest()
+            filename = 're4-install-' + digest[:16] + '.json'
+            with open(os.path.join(out_dir, filename), 'wb') as f:
+                f.write(raw)
+            old = re4['downloads']
+            vpk = next(d for d in old if d['tipo'] == 'vpk')
+            fallback = next(d for d in old if d['arquivo'] == 're4gc.zip')
+            split = dict(fallback, nome='Resident Evil 4 - Data (7 parts)', re4_mode=1,
+                         url=SITE_URL + filename, arquivo='re4-install.json',
+                         tamanho=sum(part['bytes'] for part in pak['parts']) + extras['bytes'],
+                         re4_sha256=digest)
+            fallback = dict(fallback, nome='Resident Evil 4 - Data (Full fallback)')
+            by_file = {d['arquivo']: d for d in old}
+            options = []
+            for pack in textures:
+                if pack['mode'] == 'remove_hd_files':
+                    options.append(dict(fallback, nome='Textures - None (Original)',
+                                        url=pack['direct_url'], arquivo=pack['filename'], tamanho=0,
+                                        re4_mode=3, re4_sha256=pack['sha256']))
+                else:
+                    options.append(dict(by_file[pack['filename']], re4_mode=2,
+                                        re4_sha256=pack['sha256']))
+            re4['downloads'] = [vpk, split, fallback] + options
+            assert len(re4['downloads']) == 8
+    with open(os.path.join(out_dir, 'store-v115.json'), 'w', encoding='utf-8') as f:
+        json.dump(v115, f, ensure_ascii=False, separators=(',', ':'))
+
     nd = sum(len(i['downloads']) for i in items)
     v1_nd = sum(len(i['downloads']) for i in v1['posts'])
     app = store['app']['versao'] if store['app'] else 'nenhuma'
