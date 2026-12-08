@@ -390,7 +390,7 @@ def write_store(posts, order, feat, groups, out_dir):
             with open(path, 'rb') as f:
                 raw = f.read()
             manifest = json.loads(raw)
-            pak, extras, textures = manifest['data_pak'], manifest['extras'], manifest['textures']
+            pak, extras = manifest['data_pak'], manifest['extras']
             assert manifest['game'] == 'RE4GC0001'
             assert [part['index'] for part in pak['parts']] == list(range(1, 7))
             assert sum(part['part_bytes'] for part in pak['parts']) == pak['bytes']
@@ -405,19 +405,8 @@ def write_store(posts, order, feat, groups, out_dir):
                          url=SITE_URL + filename, arquivo='re4-install.json',
                          tamanho=sum(part['bytes'] for part in pak['parts']) + extras['bytes'],
                          re4_sha256=digest)
-            fallback = dict(fallback, nome='Resident Evil 4 - Data (Full fallback)')
-            by_file = {d['arquivo']: d for d in old}
-            options = []
-            for pack in textures:
-                if pack['mode'] == 'remove_hd_files':
-                    options.append(dict(fallback, nome='Textures - None (Original)',
-                                        url=pack['direct_url'], arquivo=pack['filename'], tamanho=0,
-                                        re4_mode=3, re4_sha256=pack['sha256']))
-                else:
-                    options.append(dict(by_file[pack['filename']], re4_mode=2,
-                                        re4_sha256=pack['sha256']))
-            re4['downloads'] = [vpk, split, fallback] + options
-            assert len(re4['downloads']) == 8
+            # Only offer the multipart installer on supported clients.
+            re4['downloads'] = [vpk, split]
     with open(os.path.join(out_dir, 'store-v115.json'), 'w', encoding='utf-8') as f:
         json.dump(v115, f, ensure_ascii=False, separators=(',', ':'))
 

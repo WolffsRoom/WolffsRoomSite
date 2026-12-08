@@ -11,9 +11,8 @@ ficha:
 links:
   Download VPK (new artwork and manual): https://github.com/WolffsRoom/WolffsRoomSite/releases/download/resident-evil-4-livearea-v1.0.2/ResidentEvil4-v1.0.2-LiveAreaWolff.vpk
   Download Data: "#store-data"
-  Textures: "#store-textures"
 fontes:
-  Original port GitHub: https://github.com/mgdldev-droid/RE4-PSVITA
+  Original developer YouTube: https://www.youtube.com/@catchurupreto8603
   QuickLive: https://quicklive.lezergan.com/
 ---
 
@@ -33,7 +32,7 @@ This release is a visual customization, not a new version of the port's code.
 
 ## Credits
 
-**Port by [Catchuru Preto](https://github.com/mgdldev-droid).** All credit for developing the port goes to him. Please support the original developer and follow the project on [GitHub](https://github.com/mgdldev-droid/RE4-PSVITA)!
+**Port by [Catchuru Preto](https://www.youtube.com/@catchurupreto8603).** All credit for developing the port goes to him. Please support the original developer and follow the developer on [YouTube](https://www.youtube.com/@catchurupreto8603)!
 
 The assets were assembled using **[QuickLive](https://quicklive.lezergan.com/)**. Please support the developer behind this tool as well.
 
@@ -43,8 +42,6 @@ The assets were assembled using **[QuickLive](https://quicklive.lezergan.com/)**
 
 ## Installation
 
-Download the VPK on this page. To install the game data, open Wolff's Store on your PS Vita and select Download Data. The app extracts the files to `ux0:data/re4gc/`. Make sure your memory card has enough free space and follow the original port's instructions. Data and texture downloads are offered through the Store interface rather than directly on this page.
-
-Optional textures: choose only one level (Basic, Medium, High or Complete). Close the game before installing or switching textures.
+Download the VPK on this page. To install the game data, open Wolff's Store on your PS Vita and select Download Data. The app extracts the files to `ux0:data/re4gc/`. Make sure your memory card has enough free space and follow the original port's instructions. Use the latest Store version to install data.
 
 Enjoy!
