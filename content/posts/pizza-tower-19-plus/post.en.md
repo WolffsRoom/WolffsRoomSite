@@ -12,11 +12,21 @@ links:
 fontes:
   GitHub: https://github.com/WolffsRoom/PizzaTowerSage2019Mod2024Vita
   Original demo: https://pizza-tower-19-plus.itch.io/pizza-tower-19-plus-sage-2024-demo
+  Brazilian Portuguese translation: https://gamebanana.com/mods/541036
+clock:
+  CPU / GPU: 444 MHz / 222 MHz
+  Performance: 50 to 60 FPS
 ---
 
 Hey everyone! Wolff here!
 
-Pizza Tower '19 Plus: SAGE Demo is now available on PlayStation Vita! The port runs on a customized Butterscotch runtime with vitaGL, adapted to the handheld's hardware.
+The SAGE 2024 demo is a mod of the original SAGE 2019 demo of Pizza Tower that reimagines the game in a familiar but new way!
+
+The PS Vita version runs between 50 and 60 FPS, depending on how much chaos is happening on screen. It runs on a customized Butterscotch runtime with vitaGL.
+
+The port includes a digital manual adapted for the LiveArea and trophy support (requires the NoTrpDrm plugin). Brazilian Portuguese language support is available thanks to a translation by [MrPumpkin_P](https://gamebanana.com/mods/541036).
+
+**Recommended clock speed:** CPU 444 MHz / GPU 222 MHz.
 
 ## Highlights
 
@@ -24,7 +34,7 @@ Pizza Tower '19 Plus: SAGE Demo is now available on PlayStation Vita! The port r
 - BC3 and RGBA4444 textures, adapted shaders and rendering optimizations
 - OpenAL audio with FMOD event support
 - Animated loading screen, LiveArea and digital manual
-- Trophies and optional Brazilian Portuguese translation
+- Trophies via NoTrpDrm and optional Brazilian Portuguese translation
 
 ## Installation
 
@@ -32,4 +42,4 @@ Install the VPK and extract the data ZIP to `ux0:data/`. The resulting folder sh
 
 ## Credits
 
-PTPTeam Jr for the demo, Tour De Pizza for the original game, Butterscotch and its contributors, Rinnegatamante for vitaGL and Wolff's Room for the PS Vita port.
+PTPTeam Jr for the demo, Tour De Pizza for the original game, Butterscotch and its contributors, Rinnegatamante for vitaGL [MrPumpkin_P](https://gamebanana.com/mods/541036) for the Brazilian Portuguese translation and Wolff's Room for the PS Vita port.

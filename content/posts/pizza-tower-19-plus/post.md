@@ -31,6 +31,10 @@ links:
 fontes:
   GitHub: https://github.com/WolffsRoom/PizzaTowerSage2019Mod2024Vita
   Demo original: https://pizza-tower-19-plus.itch.io/pizza-tower-19-plus-sage-2024-demo
+  Tradução PT-BR: https://gamebanana.com/mods/541036
+clock:
+  CPU / GPU: 444 MHz / 222 MHz
+  Desempenho: 50 a 60 FPS
 downloads:
   - tipo: vpk
     nome: "Pizza Tower '19 Plus (VPK)"
@@ -47,7 +51,13 @@ downloads:
 ---
 E aí, pessoal! Wolff aqui!
 
-Pizza Tower '19 Plus: SAGE Demo está disponível para PlayStation Vita! O port utiliza uma versão personalizada do Butterscotch com vitaGL, adaptada ao hardware do portátil.
+A demo SAGE 2024 é um mod da demo original SAGE 2019 de Pizza Tower que reimagina o jogo de uma forma familiar, mas com novidades!
+
+A versão para PS Vita roda entre 50 e 60 FPS, dependendo da quantidade de ação na tela. O port utiliza uma versão personalizada do Butterscotch com vitaGL.
+
+Inclui manual digital adaptado para a LiveArea e suporte a troféus (requer o plugin NoTrpDrm). O suporte ao português brasileiro está disponível graças à tradução de [MrPumpkin_P](https://gamebanana.com/mods/541036).
+
+**Clock recomendado:** CPU 444 MHz / GPU 222 MHz.
 
 ## Destaques
 
@@ -55,7 +65,7 @@ Pizza Tower '19 Plus: SAGE Demo está disponível para PlayStation Vita! O port 
 - Texturas BC3 e RGBA4444, shaders adaptados e otimizações de renderização
 - Áudio via OpenAL com suporte a eventos FMOD
 - Tela de carregamento animada, LiveArea e manual digital
-- Troféus e tradução opcional em português brasileiro
+- Troféus via NoTrpDrm e tradução opcional em português brasileiro
 
 ## Instalação
 
@@ -63,4 +73,4 @@ Instale o VPK e extraia o ZIP de dados em `ux0:data/`. A pasta final deve ser `u
 
 ## Créditos
 
-PTPTeam Jr pela demo, Tour De Pizza pelo jogo original, Butterscotch e seus colaboradores, Rinnegatamante pelo vitaGL e Wolff's Room pelo port para PS Vita.
+PTPTeam Jr pela demo, Tour De Pizza pelo jogo original, Butterscotch e seus colaboradores, Rinnegatamante pelo vitaGL [MrPumpkin_P](https://gamebanana.com/mods/541036) pela tradução PT-BR e Wolff's Room pelo port para PS Vita.
