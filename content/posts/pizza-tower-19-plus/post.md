@@ -71,6 +71,8 @@ Inclui manual digital adaptado para a LiveArea e suporte a troféus (requer o pl
 
 Instale o VPK e extraia o ZIP de dados em `ux0:data/`. A pasta final deve ser `ux0:data/pt19plus/`. Também é possível baixar ambos diretamente pela Wolff's Store.
 
+**Nota sobre troféus:** instale e ative o plugin NoTrpDrm para utilizar o suporte a troféus do port. O plugin não é necessário para jogar.
+
 ## Créditos
 
 PTPTeam Jr pela demo, Tour De Pizza pelo jogo original, Butterscotch e seus colaboradores, Rinnegatamante pelo vitaGL [MrPumpkin_P](https://gamebanana.com/mods/541036) pela tradução PT-BR e Wolff's Room pelo port para PS Vita.

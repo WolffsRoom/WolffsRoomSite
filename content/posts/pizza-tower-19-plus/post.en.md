@@ -40,6 +40,8 @@ The port includes a digital manual adapted for the LiveArea and trophy support (
 
 Install the VPK and extract the data ZIP to `ux0:data/`. The resulting folder should be `ux0:data/pt19plus/`. Both downloads are also available through Wolff's Store.
 
+**Trophy note:** install and enable the NoTrpDrm plugin to use the port’s trophy support. The plugin is not required to play.
+
 ## Credits
 
 PTPTeam Jr for the demo, Tour De Pizza for the original game, Butterscotch and its contributors, Rinnegatamante for vitaGL [MrPumpkin_P](https://gamebanana.com/mods/541036) for the Brazilian Portuguese translation and Wolff's Room for the PS Vita port.
