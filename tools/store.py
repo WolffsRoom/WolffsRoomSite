@@ -25,7 +25,7 @@ APP_TAG_PREFIX = 'v'
 APP_ASSET = 'WolffsStore.vpk'
 COVER = (512, 288)
 SHOT = (480, 270)
-SITE_URL = 'https://wolffsroom.github.io/WolffsRoomSite/'
+SITE_URL = 'https://wolffsroom.store/'
 DEFAULT_ASSET = {'vpk': '*.vpk', 'traducao': '*.zip', 'plugin': '*.*', 'arquivo': '*.*', 'dados': '*.zip', 'app_arquivos': '*.rar'}
 DEFAULT_NAME = {'vpk': 'download.vpk', 'traducao': 'traducao.zip', 'plugin': 'plugin.suprx', 'arquivo': 'download.bin', 'dados': 'dados.zip', 'app_arquivos': 'app-patch.rar'}
 

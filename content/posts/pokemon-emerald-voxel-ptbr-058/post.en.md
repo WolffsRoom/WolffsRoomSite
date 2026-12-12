@@ -12,7 +12,7 @@ ficha:
   Status: In progress
 fontes:
   Original port by HctrRB: https://github.com/HctrRB/pokeemerald-vita-3ds
-  PT-BR project page: https://wolffsroom.github.io/WolffsRoomSite/#pokemon-emerald
+  PT-BR project page: https://wolffsroom.store/#pokemon-emerald
 ---
 Hey everyone! Wolff here.
 

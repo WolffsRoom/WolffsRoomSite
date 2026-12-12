@@ -18,7 +18,7 @@ ficha:
   Situação: Atualização em desenvolvimento
 fontes:
   Repositório do projeto: https://github.com/WolffsRoom/YouTubeOnVita
-  Página do projeto: https://wolffsroom.github.io/WolffsRoomSite/posts/youtube-on-vita/
+  Página do projeto: https://wolffsroom.store/posts/youtube-on-vita/
 ---
 
 E aí, pessoal! Wolff aqui.

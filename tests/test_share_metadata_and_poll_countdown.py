@@ -48,9 +48,9 @@ class SocialShareAndCountdownTests(unittest.TestCase):
             for slug in ("next-vita-project-poll", "youtube-on-vita"):
                 page = (Path(td) / "posts" / slug / "index.html").read_text("utf8")
                 cover = self.posts[slug]["cover"]
-                self.assertIn(f'content="https://wolffsroom.github.io/WolffsRoomSite/{cover}"', page)
-                self.assertIn(f'content="https://wolffsroom.github.io/WolffsRoomSite/posts/{slug}/"', page)
-                self.assertIn(f'location.replace("https://wolffsroom.github.io/WolffsRoomSite/#{slug}")', page)
+                self.assertIn(f'content="https://wolffsroom.store/{cover}"', page)
+                self.assertIn(f'content="https://wolffsroom.store/posts/{slug}/"', page)
+                self.assertIn(f'location.replace("https://wolffsroom.store/#{slug}")', page)
                 self.assertIn('name="twitter:card" content="summary_large_image"', page)
                 self.assertNotIn('http-equiv="refresh"', page)
 

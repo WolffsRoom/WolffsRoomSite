@@ -11,7 +11,7 @@ ficha:
   Status: Update in development
 fontes:
   Project repository: https://github.com/WolffsRoom/YouTubeOnVita
-  Project page: https://wolffsroom.github.io/WolffsRoomSite/posts/youtube-on-vita/
+  Project page: https://wolffsroom.store/posts/youtube-on-vita/
 ---
 
 Hey everyone! Wolff here.

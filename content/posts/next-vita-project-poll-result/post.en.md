@@ -15,7 +15,7 @@ ficha:
   Winning votes: "16 (84.21%)"
   Poll closed: "November 23, 2026 at 10:25 PM (BRT)"
 fontes:
-  Original poll: https://wolffsroom.github.io/WolffsRoomSite/posts/next-vita-project-poll/
+  Original poll: https://wolffsroom.store/posts/next-vita-project-poll/
 ---
 **POLL ENDED!**
 

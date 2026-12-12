@@ -51,7 +51,7 @@ jobs:
           SLUG: ${{ steps.post.outputs.slug }}
           NUM: ${{ github.event.issue.number }}
         run: |
-          url="https://wolffsroom.github.io/WolffsRoomSite/#$SLUG"
+          url="https://wolffsroom.store/#$SLUG"
           gh issue comment "$NUM" --body "Post criado em \`content/posts/$SLUG/post.md\`. O site é publicado em cerca de 1 minuto: $url
 
           Para corrigir algo, edite esse arquivo pelo GitHub."

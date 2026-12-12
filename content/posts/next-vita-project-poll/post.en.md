@@ -18,4 +18,4 @@ Four ideas for possible future PS Vita apps and experiences. **Which one would y
 Voting takes place through the **Wolff's Store** app on PlayStation Vita. These are project ideas, not confirmed releases.
 
 
-**Official results:** [New Browser for Vita won!](https://wolffsroom.github.io/WolffsRoomSite/posts/next-vita-project-poll-result/) — 16 of 19 votes.
+**Official results:** [New Browser for Vita won!](https://wolffsroom.store/posts/next-vita-project-poll-result/) — 16 of 19 votes.

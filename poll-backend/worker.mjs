@@ -2,7 +2,7 @@
  * Cloudflare Durable Object: atomic per-device dedup, retries GitHub audit.
  * No GitHub secrets or device OpenPSID must appear in the VPK or repository.
  */
-const BASE="https://wolffsroom.github.io/WolffsRoomSite/polls.json";
+const BASE="https://wolffsroom.store/polls.json";
 const HDR={"Content-Type":"application/json","Cache-Control":"no-store"};
 const send=(obj,status=200)=>new Response(JSON.stringify(obj),{status,headers:HDR});
 const validId=id=>typeof id==="string" && /^[a-z0-9][a-z0-9-]{1,46}$/.test(id);

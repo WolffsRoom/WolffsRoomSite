@@ -21,7 +21,7 @@ ficha:
   Votos no vencedor: "16 (84,21%)"
   Encerramento: "23/11/2026 às 22h25"
 fontes:
-  Enquete original: https://wolffsroom.github.io/WolffsRoomSite/posts/next-vita-project-poll/
+  Enquete original: https://wolffsroom.store/posts/next-vita-project-poll/
 ---
 **Votação Encerrada!**
 

@@ -24,4 +24,4 @@ São quatro ideias para futuros aplicativos e experiências no PS Vita. **Qual v
 A votação acontece pelo aplicativo **Wolff's Store** no PlayStation Vita. As opções são propostas de projetos, não lançamentos confirmados.
 
 
-**Resultado oficial:** [New Browser for Vita venceu!](https://wolffsroom.github.io/WolffsRoomSite/posts/next-vita-project-poll-result/) — 16 de 19 votos.
+**Resultado oficial:** [New Browser for Vita venceu!](https://wolffsroom.store/posts/next-vita-project-poll-result/) — 16 de 19 votos.

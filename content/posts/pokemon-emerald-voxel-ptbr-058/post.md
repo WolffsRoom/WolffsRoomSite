@@ -20,7 +20,7 @@ ficha:
   Situação: Em andamento
 fontes:
   Port original de HctrRB: https://github.com/HctrRB/pokeemerald-vita-3ds
-  Página do port PT-BR: https://wolffsroom.github.io/WolffsRoomSite/#pokemon-emerald
+  Página do port PT-BR: https://wolffsroom.store/#pokemon-emerald
 ---
 E aí pessoal! Wolff aqui
 
