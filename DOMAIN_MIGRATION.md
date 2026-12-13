@@ -29,3 +29,7 @@ Remove conflicting parked-domain A/AAAA or CNAME records for these hosts; do not
 Do not set GitHub Pages custom domain before DNS is ready. GitHub may redirect default URLs immediately, disrupting the existing live site and Vita catalog fetches.
 
 Already-shipped Vita Store builds must keep working via the historic GitHub Pages URL.
+
+## Visitor statistics
+
+Redeploy the existing visitors-backend Worker after changing site origins. Allow only the canonical domain, www alias and historic GitHub Pages origin. Preserve the Worker name, VISITORS binding, class and the Durable Object ID named site to keep historical counts. Browser identifiers in localStorage/sessionStorage are origin-scoped; returning visitors can be counted again after migration.

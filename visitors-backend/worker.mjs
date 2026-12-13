@@ -1,10 +1,9 @@
 // Site-only anonymous aggregate visitor statistics for Wolff's Room.
 // Does not store IP addresses, user agents, cookies, or account identifiers.
-const ORIGIN = "https://wolffsroom.github.io";
+const ORIGINS = new Set(["https://wolffsroom.store", "https://www.wolffsroom.store", "https://wolffsroom.github.io"]);
 const JSON_HEADERS = {
   "Content-Type": "application/json; charset=utf-8",
   "Cache-Control": "no-store, max-age=0",
-  "Access-Control-Allow-Origin": ORIGIN,
   "Access-Control-Allow-Methods": "GET, POST, OPTIONS",
   "Access-Control-Allow-Headers": "Content-Type",
   "Vary": "Origin"
@@ -17,25 +16,35 @@ export default {
   async fetch(request, env) {
     const path = new URL(request.url).pathname;
     const origin = request.headers.get("Origin");
-    if (path !== "/api/visitors" && path !== "/api/visitors/visit") return reply({error:"not_found"},404);
-    if (request.method === "OPTIONS") return origin === ORIGIN
-      ? new Response(null,{status:204,headers:JSON_HEADERS})
-      : reply({error:"origin"},403);
-    if (origin && origin !== ORIGIN) return reply({error:"origin"},403);
-    if (path.endsWith("/visit") && (request.method !== "POST" || origin !== ORIGIN))
-      return reply({error:"method_or_origin"},403);
-    if (!path.endsWith("/visit") && request.method !== "GET") return reply({error:"method"},405);
+    const allowed = ORIGINS.has(origin);
+    const cors = response => {
+      const headers = new Headers(response.headers);
+      if (allowed) headers.set("Access-Control-Allow-Origin", origin);
+      else headers.delete("Access-Control-Allow-Origin");
+      headers.set("Vary", "Origin");
+      return new Response(response.body, {status:response.status, headers});
+    };
+    const respond = (data, status=200) => cors(reply(data,status));
+    if (path !== "/api/visitors" && path !== "/api/visitors/visit") return respond({error:"not_found"},404);
+    if (request.method === "OPTIONS") return allowed
+      ? cors(new Response(null,{status:204,headers:JSON_HEADERS}))
+      : respond({error:"origin"},403);
+    if (origin !== null && !allowed) return respond({error:"origin"},403);
+    if (path.endsWith("/visit") && (request.method !== "POST" || !allowed))
+      return respond({error:"method_or_origin"},403);
+    if (!path.endsWith("/visit") && request.method !== "GET") return respond({error:"method"},405);
     let body = {};
     if (request.method === "POST") {
-      if (Number(request.headers.get("content-length") || 0)>500) return reply({error:"too_large"},413);
-      try { body = await request.json(); } catch { return reply({error:"invalid_json"},400); }
-      if (!token(body.visitor) || !token(body.session)) return reply({error:"invalid_id"},400);
+      if (Number(request.headers.get("content-length") || 0)>500) return respond({error:"too_large"},413);
+      try { body = await request.json(); } catch { return respond({error:"invalid_json"},400); }
+      if (!body || !token(body.visitor) || !token(body.session)) return respond({error:"invalid_id"},400);
     }
     const id=env.VISITORS.idFromName("site");
-    return env.VISITORS.get(id).fetch("https://internal.local/", {
+    const result=await env.VISITORS.get(id).fetch("https://internal.local/", {
       method:"POST",headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({mode:request.method==="POST"?"visit":"read", ...body})
+      body:JSON.stringify({visitor:body.visitor,session:body.session,mode:request.method==="POST"?"visit":"read"})
     });
+    return cors(result);
   }
 };
 export class VisitorStats {
