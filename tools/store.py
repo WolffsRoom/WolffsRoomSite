@@ -312,6 +312,19 @@ def write_store(posts, order, feat, groups, out_dir):
         if p['cover']:
             img = Image.open(os.path.join(p['folder'], os.path.basename(p['cover'])))
             it['capa'] = _save(_fit(img, COVER, p['cover_style'], p['pixel']), p['pixel'], f'{store_dir}/{slug}', 'capa', out_dir)
+        if p.get('download_icon'):
+            icon_path = os.path.join(p['folder'], os.path.basename(p['download_icon']))
+            img = Image.open(icon_path).convert('RGBA')
+            img.thumbnail((128, 128), Image.Resampling.LANCZOS)
+            buf = io.BytesIO()
+            img.save(buf, 'PNG', optimize=True)
+            data = buf.getvalue()
+            folder = f'{store_dir}/{slug}'
+            filename = f'icon-{hashlib.sha1(data).hexdigest()[:8]}.png'
+            os.makedirs(os.path.join(out_dir, folder), exist_ok=True)
+            with open(os.path.join(out_dir, folder, filename), 'wb') as f:
+                f.write(data)
+            it['icone_download'] = f'{folder}/{filename}'
         for i, s in enumerate(p['shots']):
             img = Image.open(os.path.join(p['folder'], os.path.basename(s)))
             it['capturas'].append(_save(_fit(img, SHOT, 'conter', p['pixel']), p['pixel'], f'{store_dir}/{slug}', f'cap{i}', out_dir))

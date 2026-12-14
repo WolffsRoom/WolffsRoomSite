@@ -326,6 +326,7 @@ def load_post(slug):
         'video_file': (str(meta['video_arquivo']) if str(meta.get('video_arquivo') or '').startswith('http')
                        else (img(str(meta['video_arquivo'])) if meta.get('video_arquivo') else '')),
         'trophies': bool(meta.get('trofeus')),
+        'download_icon': img(meta.get('icone_download')),
         'cover': img(meta.get('capa')), 'cover_style': str(meta.get('capa_estilo') or 'cobrir'),
         'pixel': bool(meta.get('pixelado')), 'shots': [img(s) for s in (meta.get('capturas') or [])],
         'addon_shots': [img(s) for s in (meta.get('capturas_addons') or [])],

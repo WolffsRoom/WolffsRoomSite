@@ -1,5 +1,5 @@
 ---
-titulo: "Resident Evil 4 - DE (Manual + New Live Area)"
+titulo: "Resident Evil 4 - DE"
 categoria: ports
 grupo: Outras equipes
 autor: "Catchuru Preto"
@@ -10,6 +10,7 @@ status: "Disponível"
 novidade: Release
 resumo: "Novos assets da LiveArea e manual digital adaptado para o port de Resident Evil 4 no PS Vita."
 capa: capa.png
+icone_download: icon0.png
 capturas:
   - captura-1.png
   - captura-2.png
@@ -30,7 +31,7 @@ fontes:
   QuickLive: https://quicklive.lezergan.com/
 downloads:
   - tipo: vpk
-    nome: "Resident Evil 4 - New LiveArea + Manual"
+    nome: "Resident Evil 4 - DE"
     url: https://github.com/WolffsRoom/WolffsRoomSite/releases/download/resident-evil-4-livearea-v1.0.2/ResidentEvil4-v1.0.2-LiveAreaWolff.vpk
     arquivo: ResidentEvil4-v1.0.2-LiveAreaWolff.vpk
     tamanho: 41186665
@@ -38,7 +39,7 @@ downloads:
     versao: "1.0.2"
     precisa_dados: true
   - tipo: dados
-    nome: "Resident Evil 4 - Data"
+    nome: "Resident Evil 4 - DE"
     url: https://drive.google.com/file/d/1n4E5nN4d0fA-9Ofl7adriOgzUyti9tTF/view?usp=sharing
     arquivo: re4gc.zip
     tamanho: 2511645092

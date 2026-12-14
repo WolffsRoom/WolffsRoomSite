@@ -1,5 +1,5 @@
 ---
-titulo: "Resident Evil 4 - DE (Manual + New Live Area)"
+titulo: "Resident Evil 4 - DE"
 tag: "Port · PS Vita · LiveArea"
 status: "Available"
 resumo: "New LiveArea assets and an adapted digital manual for the Resident Evil 4 PS Vita port."
