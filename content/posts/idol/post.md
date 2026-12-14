@@ -6,6 +6,8 @@ data: 2026-06-01
 tag: Port · Godot · PS Vita
 status: Em andamento
 resumo: Port para PS Vita, com tradução em andamento.
+notificacao_titleid: IDOL00001
+icone_download: icon0.png
 capa: capa.jpg
 ficha:
   Status: Em andamento

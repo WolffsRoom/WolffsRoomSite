@@ -6,6 +6,8 @@ data: 2026-05-20
 tag: Port · GameMaker · PS Vita
 status: Jogável
 resumo: Port de Undertale Yellow para o PS Vita.
+notificacao_titleid: UTYV00001
+icone_download: icon0.png
 capa: capa.jpg
 pixelado: true
 ficha:

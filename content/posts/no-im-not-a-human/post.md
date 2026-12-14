@@ -9,6 +9,8 @@ resumo: Port nativo não oficial de No, I’m not a Human para PS Vita, em fase 
   fechados.
 chamada: Quem bate à sua porta durante a noite? No, I’m not a Human está em desenvolvimento
   para PS Vita.
+notificacao_titleid: NHVT00001
+icone_download: icon0.png
 capa: capa.png
 capturas:
 - captura-1.png

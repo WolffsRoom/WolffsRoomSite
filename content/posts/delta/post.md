@@ -7,6 +7,8 @@ tag: Port · GameMaker · PS Vita
 status: 81% · Jogável
 resumo: Deltarune, capítulos 1 a 5, no PS Vita.
 progresso: 81
+notificacao_titleid: DELT00001
+icone_download: icon0.png
 capa: capa.jpg
 pixelado: true
 trofeus: true

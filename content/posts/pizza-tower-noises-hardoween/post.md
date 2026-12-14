@@ -5,11 +5,14 @@ grupo: Finalizado
 data: 2026-11-22 17:14
 tag: Port · GameMaker · PS Vita
 status: v0.41 · Jogável
+atualizado_em: "2026-11-22 17:14:00"
 novidade: Release
 versao: v0.41
 resumo: "Noise's Hardoween Demo chega ao PS Vita na v0.41, com correções gráficas e otimização automática do data.win no primeiro boot."
 chamada: "The Noise chega ao PlayStation Vita! A demo de Halloween de Pizza Tower em um port nativo com otimizações de textura, gráficos e áudio."
 progresso: 95
+notificacao_titleid: PTNHW0001
+icone_download: icon0.png
 capa: capa.png
 pixelado: true
 ficha:

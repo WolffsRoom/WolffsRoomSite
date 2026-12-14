@@ -7,6 +7,8 @@ data: 2025-01-27
 tag: Mod · PS Vita
 status: Ainda não disponível
 resumo: Aumenta a quantidade e os valores dos itens saqueados.
+notificacao_titleid: PCSE00919
+icone_download: icon0.png
 capa: capa.jpg
 capturas:
 - captura-1.jpg

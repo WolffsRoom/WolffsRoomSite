@@ -7,6 +7,8 @@ data: 2026-11-14 11:45
 tag: Ferramenta · Arquivos
 status: v0.6.2
 resumo: Gerenciador de arquivos com interface moderna e suporte a toque. Fork do VitaShell.
+notificacao_titleid: FILEMNGR1
+icone_download: icon0.png
 capa: capa.webp
 capturas:
   - captura-grid.png

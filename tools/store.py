@@ -354,6 +354,7 @@ def write_store(posts, order, feat, groups, out_dir):
             'novidade': p.get('news_kind') or '',
             'github_downloads_total': p.get('github_downloads_total'),
             'upstream_release': p.get('upstream_release'),
+            'notificacao_titleid': p.get('notification_titleid') if re.fullmatch(r'[A-Z0-9]{9}',p.get('notification_titleid') or '') else '',
             'enquete': ({**p['poll'],
                          'closed': bool(p['poll'].get('counts')),
                          'counts': p['poll'].get('counts') or [],

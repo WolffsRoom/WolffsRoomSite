@@ -7,6 +7,8 @@ tag: Port · GameMaker · PS Vita
 status: 95% · Jogável
 resumo: Port nativo não oficial de Void Stranger para o PS Vita.
 progresso: 95
+notificacao_titleid: VSTR00001
+icone_download: icon0.png
 capa: capa.jpg
 pixelado: true
 ficha:

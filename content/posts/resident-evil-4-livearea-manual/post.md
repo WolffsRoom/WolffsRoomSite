@@ -13,6 +13,7 @@ atualizado_em: "2026-12-08 13:41:18"
 repositorio_original: https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT
 resumo: "Port nativo de Resident Evil 4 (GameCube) para PS Vita em beta pública, com LiveArea personalizada e manual digital."
 capa: capa.png
+notificacao_titleid: RE4GC0001
 icone_download: icon0.png
 video: https://www.youtube.com/watch?v=Y4bik-d6vKc
 video_legenda: "Resident Evil 4 - DE no PS Vita"

@@ -11,6 +11,8 @@ novidade: Release
 versao: v0.59
 resumo: "Toque real na interface de Darkest Dungeon no PS Vita, sem substituir os controles físicos."
 chamada: "Um toque para selecionar e ativar elementos da interface, com painel próprio e controles preservados."
+notificacao_titleid: PCSE00919
+icone_download: icon0.png
 capa: capa.png
 capturas:
   - captura-1.png

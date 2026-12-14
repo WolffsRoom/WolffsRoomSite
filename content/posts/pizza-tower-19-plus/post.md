@@ -5,8 +5,11 @@ grupo: Finalizado
 data: "2026-12-09 22:09"
 tag: "Port · GameMaker · PS Vita"
 status: "Disponível"
+atualizado_em: "2026-12-09 22:21:54"
 novidade: Release
 resumo: "Pizza Tower '19 Plus chega ao PS Vita com runtime nativo, troféus e tradução opcional em português."
+notificacao_titleid: PT19PLUS1
+icone_download: icon0.png
 capa: capa.png
 pixelado: true
 trofeus: true

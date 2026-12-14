@@ -19,6 +19,8 @@ chamada: '**A verdadeira experiência do YouTube on TV, trazida ao PlayStation V
 
   Versões Full e Lite disponíveis.'
 
+notificacao_titleid: YTVCB0001
+icone_download: icon0.png
 capa: release-v065.png
 capturas:
 - captura-1.png

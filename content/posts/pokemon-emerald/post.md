@@ -7,9 +7,11 @@ autor_url: https://github.com/HctrRB
 data: 2026-11-16 01:01
 tag: Port nativo · PS Vita · PT-BR · v0.5.8
 status: Disponível · v0.5.8
+atualizado_em: "2026-11-20 18:20:40"
 novidade: Update
 resumo: Pokémon Emerald PT-BR v0.5.8 para PS Vita, com novas telas, melhorias no jogo, câmera ajustada e LiveArea personalizada.
 chamada: Nova v0.5.8 PT-BR, menus aprimorados, mundo voxel 3D e câmera livre com movimento alinhado à tela.
+icone_download: icon0.png
 capa: capa.png
 capturas:
   - captura-1.png

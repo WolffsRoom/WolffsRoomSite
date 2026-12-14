@@ -7,6 +7,8 @@ data: 2026-11-14 11:55
 tag: Ferramenta · Arquivos
 status: Em desenvolvimento
 resumo: Gerenciador de arquivos nativo para PS Vita com a interface, sons e transições do próprio sistema.
+notificacao_titleid: FILEMGR01
+icone_download: icon0.png
 capa: capa.webp
 capturas:
   - captura-menu.png

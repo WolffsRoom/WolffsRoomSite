@@ -5,10 +5,13 @@ grupo: Em andamento
 data: 2026-11-29 23:08
 tag: Port · Unity · PS Vita
 status: v0.33 · Jogável
+atualizado_em: "2026-11-29 23:08:00"
 novidade: Release
 versao: v0.33
 resumo: A demo gratuita de Coffee Talk Tokyo chega ao PS Vita em um backport nativo de Unity 6 para Unity 2017.
 chamada: Cada xícara guarda uma história. Agora, no PlayStation Vita! Experimente a demo gratuita de Coffee Talk Tokyo.
+notificacao_titleid: CTTK01001
+icone_download: icon0.png
 capa: capa.png
 pixelado: true
 capturas:

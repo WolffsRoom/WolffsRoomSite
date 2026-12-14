@@ -5,11 +5,14 @@ grupo: Finalizado
 data: 2026-11-14 17:59
 tag: Port · GameMaker · PS Vita
 status: v0.64 · Jogável
+atualizado_em: "2026-11-18 23:53:54"
 novidade: Update
 versao: v0.64
 resumo: "Atualização v0.64 do Pizza Tower SAGE 2019 no PS Vita, com correção da ordem de camadas e retorno do analógico esquerdo para ações para cima."
 chamada: Pizza Tower SAGE 2019 chegou ao PS Vita! Demo v14 jogável em 60 FPS com Pizzascape, Oregano Desert e Snick Challenge.
 progresso: 95
+notificacao_titleid: PTSAGE001
+icone_download: icon0.png
 capa: capa.png
 pixelado: true
 ficha:
