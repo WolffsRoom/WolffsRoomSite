@@ -327,6 +327,7 @@ def load_post(slug):
                        else (img(str(meta['video_arquivo'])) if meta.get('video_arquivo') else '')),
         'trophies': bool(meta.get('trofeus')),
         'download_icon': img(meta.get('icone_download')),
+        'upstream_repo': str(meta.get('repositorio_original') or '').strip(),
         'cover': img(meta.get('capa')), 'cover_style': str(meta.get('capa_estilo') or 'cobrir'),
         'pixel': bool(meta.get('pixelado')), 'shots': [img(s) for s in (meta.get('capturas') or [])],
         'addon_shots': [img(s) for s in (meta.get('capturas_addons') or [])],
@@ -813,10 +814,19 @@ def article(p0, lang):
     if p0.get('github_downloads_total') is not None and (p['links'] or p.get('downloads')):
         total = f"{p0['github_downloads_total']:,}".replace(',', '.')
         label = 'Total de downloads' if lang == 'pt' else 'Total downloads'
+        if p0.get('upstream_repo'):
+            label = 'Downloads do port original' if lang == 'pt' else 'Original port downloads'
         side += (f'<div class="wr-sh-s wr-gh-download-count" style="{BOX};text-align:center">'
                  f'<span style="display:block;color:#aaa;font-size:14px;margin-bottom:12px">{label}</span>'
                  f'<strong style="{DF}font-size:clamp(17px,2vw,23px);color:#fff">{total}</strong>'
                  '</div>\n')
+    original = p0.get('upstream_release')
+    if original and original.get('latest_tag'):
+        tag = original['latest_tag']
+        label = 'Última release original' if lang == 'pt' else 'Latest original release'
+        suffix = ' (Beta)' if original.get('prerelease') else ''
+        side += (f'<div class="wr-sh-s" style="{BOX}"><h2 style="{H2}">{e(label)}</h2>'
+                 f'<a href="{e(original["releases_url"])}" target="_blank" rel="noopener">{e(tag + suffix)}</a></div>')
     if p['meta']:
         rows = '\n'.join(f'<div style="display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 16px; row-gap: 2px; border-bottom: 4px solid #2e2e2e; padding-bottom: 8px"><dt style="flex: 0 0 auto; color: #a8a8a8">{e(k)}</dt><dd style="margin: 0 0 0 auto; flex: 0 1 auto; text-align: right; font-weight: 700">{inline(v)}</dd></div>' for k, v in p['meta'])
         side += f'<div class="wr-sh-s" style="{BOX}">\n<h2 style="{H2}">{e(ui["info"])}</h2>\n<dl style="margin: 0; display: flex; flex-direction: column; gap: 8px">\n{rows}\n</dl>\n</div>\n'

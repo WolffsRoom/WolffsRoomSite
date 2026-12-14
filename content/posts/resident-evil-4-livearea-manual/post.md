@@ -8,6 +8,9 @@ data: "2026-12-03 23:55"
 tag: "Port · PS Vita · LiveArea"
 status: "Disponível"
 novidade: Release
+destaque_home: false
+atualizado_em: "2026-12-08 13:41:18"
+repositorio_original: https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT
 resumo: "Novos assets da LiveArea e manual digital adaptado para o port de Resident Evil 4 no PS Vita."
 capa: capa.png
 icone_download: icon0.png
@@ -24,9 +27,11 @@ ficha:
   Plataforma: PS Vita
   Manual: 10 páginas em inglês
 links:
-  Download VPK (nova arte e manual): https://github.com/WolffsRoom/WolffsRoomSite/releases/download/resident-evil-4-livearea-v1.0.2/ResidentEvil4-v1.0.2-LiveAreaWolff.vpk
+  Download VPK: https://github.com/WolffsRoom/WolffsRoomSite/releases/download/resident-evil-4-livearea-v1.0.2/ResidentEvil4-v1.0.2-LiveAreaWolff.vpk
   Download Data: "#store-data"
 fontes:
+  Repositório oficial (Catchuru): https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT
+  Releases oficiais: https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT/releases
   Canal do desenvolvedor original: https://www.youtube.com/@catchurupreto8603
   QuickLive: https://quicklive.lezergan.com/
 downloads:
@@ -58,6 +63,10 @@ Preparei uma nova apresentação para o port de **Resident Evil 4 no PS Vita**, 
 - Manual digital em inglês, adaptado para o visualizador de manuais do PS Vita.
 
 Esta publicação é uma personalização visual e não uma nova versão do código do port.
+
+## Port original
+
+O port nativo de GameCube para PS Vita é desenvolvido por Catchuru Preto. O README oficial identifica a versão v1.0.2 como beta pública. Consulte o [repositório original](https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT) para documentação e [releases](https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT/releases), ou relate problemas nas [issues](https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT/issues). O VPK desta página contém a personalização da LiveArea e do manual, não uma nova versão do port.
 
 ## Créditos
 

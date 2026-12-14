@@ -94,6 +94,12 @@ For detailed instructions, see [COMO-POSTAR.md](COMO-POSTAR.md).
 
 ---
 
+## Original Project Sources
+
+- [Resident Evil 4 PS Vita Port](https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT) by Catchuru Preto, including its [official releases](https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT/releases) and [issue tracker](https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT/issues). Wolff's Room provides the custom LiveArea artwork and manual; the original developer maintains the port. Release statistics are retrieved from the original project's public Git API when available.
+
+---
+
 ## Disclaimer
 
 _Wolff's Room is an independent, unofficial fan project and is not affiliated with Sony Interactive Entertainment or the original developers and publishers._

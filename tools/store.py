@@ -209,10 +209,64 @@ def github_total_downloads(repo):
     return None  # too many pages: fail closed instead of reporting partial sums
 
 
+# Public API of the project's self-hosted Gitea/Forgejo instance.
+# Explicit allowlist: never send GITHUB_TOKEN or other credentials to this host.
+_UPSTREAM_REPO = re.compile(r'https://git\.confessoque\.com/([A-Za-z0-9_-]+)/([A-Za-z0-9_.-]+)/?\Z')
+
+def upstream_release_data(url):
+    match = _UPSTREAM_REPO.fullmatch(url or '')
+    if not match:
+        return None
+    root = url.rstrip('/')
+    api = 'https://git.confessoque.com/api/v1/repos/' + '/'.join(match.groups())
+    releases = []
+    try:
+        for page in range(1, 51):
+            req = urllib.request.Request(
+                f'{api}/releases?limit=50&page={page}',
+                headers={'Accept': 'application/json', 'User-Agent': 'WolffsRoomSite-build'})
+            with urllib.request.urlopen(req, timeout=10) as response:
+                # Limit response size; the API is public and receives no secrets.
+                raw = response.read(4 * 1024 * 1024 + 1)
+                if len(raw) > 4 * 1024 * 1024:
+                    return None
+                batch = json.loads(raw)
+            if not isinstance(batch, list) or any(not isinstance(r, dict) for r in batch):
+                return None
+            releases.extend(r for r in batch if not r.get('draft'))
+            if len(batch) < 50:
+                break
+        else:
+            return None
+    except Exception as exc:
+        print(f'aviso: releases originais indisponíveis ({match.group(1)}/{match.group(2)}): {type(exc).__name__}')
+        return None
+    latest = max(releases, key=lambda r: str(r.get('published_at') or r.get('created_at') or ''), default={})
+    assets = [a for r in releases for a in (r.get('assets') or [])]
+    counts = [a.get('download_count') if isinstance(a, dict) else None for a in assets]
+    total = sum(counts) if counts and all(type(c) is int and c >= 0 for c in counts) else None
+    # An empty release list has no measured asset-download total.
+    return {'repository': root, 'releases_url': root + '/releases',
+            'release_count': len(releases), 'latest_tag': str(latest.get('tag_name') or ''),
+            'latest_name': str(latest.get('name') or ''),
+            'published_at': str(latest.get('published_at') or ''),
+            'prerelease': bool(latest.get('prerelease')), 'downloads_total': total}
+
+
 def populate_download_totals(posts):
     """Cache per repository for one build; share the same totals site/Vita."""
     counts = {}
     for post in posts.values():
+        if post.get('upstream_repo'):
+            url = post['upstream_repo']
+            if url not in counts:
+                counts[url] = upstream_release_data(url)
+            info = counts[url]
+            post['upstream_release'] = info
+            # Existing Vita clients already consume this numeric field. Use the
+            # explicitly configured original repo rather than the site's assets.
+            post['github_downloads_total'] = info.get('downloads_total') if info else None
+            continue
         repo = github_project_repo(post)
         if not repo:
             post['github_downloads_total'] = None
@@ -299,6 +353,7 @@ def write_store(posts, order, feat, groups, out_dir):
             'autor_url': p.get('author_url') or '',
             'novidade': p.get('news_kind') or '',
             'github_downloads_total': p.get('github_downloads_total'),
+            'upstream_release': p.get('upstream_release'),
             'enquete': ({**p['poll'],
                          'closed': bool(p['poll'].get('counts')),
                          'counts': p['poll'].get('counts') or [],

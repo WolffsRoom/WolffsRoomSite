@@ -9,9 +9,11 @@ ficha:
   Platform: PS Vita
   Manual: 10 pages in English
 links:
-  Download VPK (new artwork and manual): https://github.com/WolffsRoom/WolffsRoomSite/releases/download/resident-evil-4-livearea-v1.0.2/ResidentEvil4-v1.0.2-LiveAreaWolff.vpk
+  Download VPK: https://github.com/WolffsRoom/WolffsRoomSite/releases/download/resident-evil-4-livearea-v1.0.2/ResidentEvil4-v1.0.2-LiveAreaWolff.vpk
   Download Data: "#store-data"
 fontes:
+  Official repository (Catchuru): https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT
+  Official releases: https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT/releases
   Original developer YouTube: https://www.youtube.com/@catchurupreto8603
   QuickLive: https://quicklive.lezergan.com/
 ---
@@ -29,6 +31,10 @@ I've put together a refreshed presentation for the **Resident Evil 4 PS Vita por
 - An English digital manual adapted for the PS Vita manual viewer.
 
 This release is a visual customization, not a new version of the port's code.
+
+## Original port
+
+The native GameCube port for PS Vita is developed by Catchuru Preto. The official README identifies v1.0.2 as a public beta. Visit the [original repository](https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT) for documentation and [releases](https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT/releases), or report problems through its [issues](https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT/issues). The VPK on this page contains the LiveArea and manual customization, not a new version of the port.
 
 ## Credits
 
