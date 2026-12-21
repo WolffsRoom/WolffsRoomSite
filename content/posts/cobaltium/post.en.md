@@ -47,15 +47,20 @@ This is the project's first public alpha. There is plenty of work left to do, bu
 
 ## Requirements and installation
 
-1. PS Vita or PS TV with HENkaku / Ensō.
-2. Install the [kubridge plugin](https://github.com/bythos14/kubridge): place `kubridge.skprx` in `ur0:tai/`, register it under `*KERNEL` in `ur0:tai/config.txt` and reboot.
-3. Install the full Cobaltium VPK through Wolff's Store or VitaShell.
-4. Launch the browser from LiveArea. Its first launch may take longer while shaders compile.
+- 1. PS Vita or PS TV with HENkaku / Ensō.
+- 2. Install the [kubridge plugin](https://github.com/bythos14/kubridge): place `kubridge.skprx` in `ur0:tai/`, register it in the KERNEL section (marked with an asterisk before KERNEL) of `ur0:tai/config.txt` and reboot.
+- 3. Install the full Cobaltium VPK through Wolff's Store or VitaShell.
+- 4. Launch the browser from LiveArea. Its first launch may take longer while shaders compile.
 
 ## Please note: alpha release
 
 The browser can still be slow, encounter compatibility issues or crash. Heavy pages can exceed the Vita's memory; anti-bot checks and CAPTCHAs may fail. WebGL, extensions and account synchronization are not supported yet.
 
-Please report issues along with the page URL, logs from `ux0:data/vitabrowser/` and, when available, the crash dump from `ux0:data/psp2core-*.psp2dmp` on [GitHub Issues](https://github.com/WolffsRoom/Cobaltium/issues).
+Please report issues along with the page URL, logs from `ux0:data/vitabrowser/` and, when available, the .psp2dmp crash dump starting with psp2core- in `ux0:data/` on [GitHub Issues](https://github.com/WolffsRoom/Cobaltium/issues).
 
-Vita means life!
+## Credits
+
+- Wolff’s Room for Cobaltium development.
+- Google for Chromium and Cobalt; Rinnegatamante for vitaGL; bythos14 for kubridge; the VitaSDK team and contributors.
+
+**Vita means life!**
