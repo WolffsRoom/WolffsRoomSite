@@ -14,7 +14,9 @@ ficha:
 links:
   Download VPK: https://github.com/WolffsRoom/Cobaltium/releases/download/v0.18/Cobaltium.vpk
 fontes:
-  Source code and README: https://github.com/WolffsRoom/Cobaltium
+  GitHub (PS Vita): https://wolffsroom.github.io/WolffsStore/WolffsRoom/Cobaltium/
+  Releases (PS Vita): https://wolffsroom.github.io/WolffsStore/WolffsRoom/Cobaltium/releases/
+  GitHub: https://github.com/WolffsRoom/Cobaltium
   v0.18 release notes: https://github.com/WolffsRoom/Cobaltium/releases/tag/v0.18
 clock:
   CPU / GPU: 444 MHz / 222 MHz (automatic)

@@ -40,7 +40,9 @@ ficha:
 links:
   Baixar VPK: https://github.com/WolffsRoom/Cobaltium/releases/download/v0.18/Cobaltium.vpk
 fontes:
-  Código-fonte e README: https://github.com/WolffsRoom/Cobaltium
+  GitHub (PS Vita): https://wolffsroom.github.io/WolffsStore/WolffsRoom/Cobaltium/
+  Releases (PS Vita): https://wolffsroom.github.io/WolffsStore/WolffsRoom/Cobaltium/releases/
+  GitHub: https://github.com/WolffsRoom/Cobaltium
   Notas da release v0.18: https://github.com/WolffsRoom/Cobaltium/releases/tag/v0.18
 clock:
   CPU / GPU: 444 MHz / 222 MHz (automático)
@@ -52,7 +54,7 @@ downloads:
   versao: '0.18'
   titleid: VTBR00001
   tamanho: 45194360
-  instrucoes: https://github.com/WolffsRoom/Cobaltium/releases/tag/v0.18
+  instrucoes: https://wolffsroom.github.io/WolffsStore/WolffsRoom/Cobaltium/releases/
 ---
 
 E aí, pessoal! Wolff aqui.
