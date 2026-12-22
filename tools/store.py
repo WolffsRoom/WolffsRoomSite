@@ -253,10 +253,50 @@ def upstream_release_data(url):
             'prerelease': bool(latest.get('prerelease')), 'downloads_total': total}
 
 
+RE4_LEGACY_RELEASE = '/repos/WolffsRoom/WolffsRoomSite/releases/tags/resident-evil-4-livearea-v1.0.2'
+RE4_LEGACY_ASSET = 'ResidentEvil4-v1.0.2-LiveAreaWolff.vpk'
+RE4_R2_STATS = 'https://downloads.wolffsroom.store/v1/stats/re4-vpk'
+
+
+def re4_legacy_count():
+    # Count only the former RE4 VPK, never other projects in WolffsRoomSite.
+    release = _api(RE4_LEGACY_RELEASE)
+    if not isinstance(release, dict) or release.get('draft'):
+        return None
+    assets = [a for a in release.get('assets') or [] if isinstance(a, dict) and a.get('name') == RE4_LEGACY_ASSET]
+    if len(assets) != 1:
+        return None
+    n = assets[0].get('download_count')
+    return n if type(n) is int and n >= 0 else None
+
+
+def re4_r2_count():
+    try:
+        req = urllib.request.Request(RE4_R2_STATS, headers={'Accept': 'application/json', 'User-Agent': 'WolffsRoomSite-build'})
+        with urllib.request.urlopen(req, timeout=10) as response:
+            raw = response.read(2049)
+        if len(raw) > 2048:
+            return None
+        obj = json.loads(raw)
+        n = obj.get('downloads') if isinstance(obj, dict) else None
+        return n if type(n) is int and n >= 0 else None
+    except Exception as exc:
+        print(f'aviso: contador R2 de RE4 indisponível ({type(exc).__name__})')
+        return None
+
+
 def populate_download_totals(posts):
     """Cache per repository for one build; share the same totals site/Vita."""
     counts = {}
     for post in posts.values():
+        if post.get('download_counter') == 're4-vpk':
+            legacy, current = re4_legacy_count(), re4_r2_count()
+            post['re4_legacy_downloads'] = legacy
+            post['re4_r2_downloads'] = current
+            post['github_downloads_total'] = legacy + current if legacy is not None and current is not None else None
+            if post.get('upstream_repo'):
+                post['upstream_release'] = upstream_release_data(post['upstream_repo'])
+            continue
         if post.get('upstream_repo'):
             url = post['upstream_repo']
             if url not in counts:

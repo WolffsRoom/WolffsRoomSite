@@ -329,6 +329,7 @@ def load_post(slug):
         'download_icon': img(meta.get('icone_download')),
         'notification_titleid': str(meta.get('notificacao_titleid') or '').strip(),
         'upstream_repo': str(meta.get('repositorio_original') or '').strip(),
+        'download_counter': str(meta.get('contador_downloads') or '').strip(),
         'cover': img(meta.get('capa')), 'cover_style': str(meta.get('capa_estilo') or 'cobrir'),
         'pixel': bool(meta.get('pixelado')), 'shots': [img(s) for s in (meta.get('capturas') or [])],
         'addon_shots': [img(s) for s in (meta.get('capturas_addons') or [])],
@@ -338,6 +339,8 @@ def load_post(slug):
     }
     if p['news_kind'] not in ('', 'Release', 'Update'):
         raise PostError('novidade: use Release ou Update (ou deixe vazio)')
+    if p['download_counter'] not in ('', 're4-vpk'):
+        raise PostError('contador_downloads: valor inválido')
     p['downloads'] = parse_downloads(meta.get('downloads'))
     p['video_label'] = str(meta.get('video_legenda') or '')
     p['bars_title'] = str(meta.get('titulo_barras') or '')
@@ -815,12 +818,16 @@ def article(p0, lang):
     if p0.get('github_downloads_total') is not None and (p['links'] or p.get('downloads')):
         total = f"{p0['github_downloads_total']:,}".replace(',', '.')
         label = 'Total de downloads' if lang == 'pt' else 'Total downloads'
-        if p0.get('upstream_repo'):
+        legacy = p0.get('re4_legacy_downloads')
+        combined = p0.get('download_counter') == 're4-vpk' and type(legacy) is int
+        if p0.get('upstream_repo') and not combined:
             label = 'Downloads do port original' if lang == 'pt' else 'Original port downloads'
+        live_attr = f' data-wr-re4-legacy="{legacy}"' if combined else ''
+        note = ('<span style="display:block;color:#aaa;font-size:12px;margin-top:8px">GitHub + R2 (VPK)</span>' if combined else '')
         side += (f'<div class="wr-sh-s wr-gh-download-count" style="{BOX};text-align:center">'
                  f'<span style="display:block;color:#aaa;font-size:14px;margin-bottom:12px">{label}</span>'
-                 f'<strong style="{DF}font-size:clamp(17px,2vw,23px);color:#fff">{total}</strong>'
-                 '</div>\n')
+                 f'<strong{live_attr} style="{DF}font-size:clamp(17px,2vw,23px);color:#fff">{total}</strong>'
+                 + note + '</div>\n')
     original = p0.get('upstream_release')
     if original and original.get('latest_tag'):
         tag = original['latest_tag']

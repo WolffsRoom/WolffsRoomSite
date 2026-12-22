@@ -8,15 +8,16 @@ data: 2026-12-03 23:55
 tag: Port · PS Vita · GameCube
 status: Beta pública v1.1.4
 novidade: Update
-destaque_home: false
-atualizado_em: '2026-12-22 01:04:45'
+destaque_home: true
+contador_downloads: re4-vpk
+atualizado_em: '2026-12-22 01:17:03'
 repositorio_original: https://git.confessoque.com/Catchuru/RE4-PSVITA-PORT
 resumo: Port nativo de Resident Evil 4 (GameCube) para PS Vita, atualizado para v1.1.4 com novidades em The Mercenaries e
   resolução de 720×408.
 capa: capa.png
 notificacao_titleid: RE4GC0001
 icone_download: icon0.png
-video: https://www.youtube.com/watch?v=Y4bik-d6vKc
+video: https://www.youtube.com/watch?v=JAR2XdcCefY
 video_legenda: Resident Evil 4 - Definitive Edition no PS Vita
 capturas:
 - captura-1.png
@@ -43,7 +44,7 @@ downloads:
   nome: Resident Evil 4 - VPK v1.1.4
   url: https://downloads.wolffsroom.store/v1/download/RE4-v1.1.4.vpk
   arquivo: RE4-v1.1.4.vpk
-  tamanho: 13397959
+  tamanho: 13397997
   titleid: RE4GC0001
   versao: '11.04'
   precisa_dados: true

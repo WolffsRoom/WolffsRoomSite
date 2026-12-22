@@ -983,6 +983,27 @@ class Component extends DCLogic {
     if (CATS.indexOf(h) !== -1) return { view: h, post: null };
     return { view: 'inicio', post: null };
   }
+  var re4CountFetchedAt = 0;
+  function refreshRe4Downloads() {
+    if (!window.fetch || Date.now() - re4CountFetchedAt < 30000) return;
+    var counts = document.querySelectorAll('[data-wr-re4-legacy]');
+    if (!counts.length) return;
+    re4CountFetchedAt = Date.now();
+    fetch('https://downloads.wolffsroom.store/v1/stats/re4-vpk', {cache:'no-store', credentials:'omit'})
+      .then(function(response){ if(!response.ok) throw Error('counter unavailable'); return response.json(); })
+      .then(function(value){
+        if(!Number.isSafeInteger(value.downloads) || value.downloads < 0) return;
+        counts.forEach(function(el){
+          var legacy = Number(el.getAttribute('data-wr-re4-legacy'));
+          if(Number.isSafeInteger(legacy) && legacy >= 0) {
+            el.textContent = String(legacy + value.downloads).replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+          }
+        });
+      }).catch(function(){ /* retain last successful static build value */ });
+  }
+  setInterval(function(){
+    if (!document.hidden && comp.state.post === 'resident-evil-4-gamecube') refreshRe4Downloads();
+  },60000);
   function render() {
     if (rendering) return;
     rendering = true;
@@ -1012,6 +1033,7 @@ class Component extends DCLogic {
       try { lastRead = localStorage.getItem('wr-journal-news-seen') || ''; } catch (e) {}
       newsControl.classList.toggle('wr-journal-unread', latestNews !== lastRead);
     }
+    if (comp.state.post === 'resident-evil-4-gamecube') refreshRe4Downloads();
     rendering = false;
   }
   // The address-bar URL and right-click "Copy link" must use the same
