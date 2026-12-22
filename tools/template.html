@@ -978,6 +978,7 @@ class Component extends DCLogic {
     }
     if (h === 'reviews') h = 'journal'; /* old links remain valid */
     if (h === 'godot-v03') h = 'godot'; /* consolidated article */
+    if (h === 'resident-evil-4-livearea-manual') h = 'resident-evil-4-gamecube';
     if (h && ('p_' + h) in vals) return { post: h };
     if (CATS.indexOf(h) !== -1) return { view: h, post: null };
     return { view: 'inicio', post: null };

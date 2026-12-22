@@ -1411,6 +1411,11 @@ def build():
     page = page.replace('<!--OGURL-->', SITE_URL)
     open(os.path.join(OUT, 'index.html'), 'w', encoding='utf-8').write(page)
     write_share_pages(posts)
+    if 'resident-evil-4-gamecube' in posts:
+        alias = os.path.join(OUT, 'posts', 'resident-evil-4-livearea-manual')
+        os.makedirs(alias, exist_ok=True)
+        shutil.copyfile(os.path.join(OUT, 'posts', 'resident-evil-4-gamecube', 'index.html'),
+                        os.path.join(alias, 'index.html'))
     open(os.path.join(OUT, '.nojekyll'), 'w').write('')
     import store  # catálogo do app Wolff's Store (PS Vita)
     store.write_store(posts, order, feat, GROUPS, OUT)
