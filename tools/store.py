@@ -489,33 +489,39 @@ def write_store(posts, order, feat, groups, out_dir):
     with open(os.path.join(out_dir, 'store-v105.json'), 'w', encoding='utf-8') as f:
         json.dump(v105, f, ensure_ascii=False, separators=(',', ':'))
 
-    # v1.1.5: versioned RE4 multipart installer. Legacy catalogs remain unchanged.
+    # The released Vita client recognizes RE4's special texture installer by
+    # the original internal slug. Preserve that ID only in store-v115.json:
+    # the website and older catalogs retain the new public slug.
     v115 = copy.deepcopy(v105)
-    slug = 'resident-evil-4-livearea-manual'
+    slug = 'resident-evil-4-gamecube'
     re4 = next((it for it in v115['posts'] if it['slug'] == slug), None)
-    if re4 and slug in posts:
-        path = os.path.join(posts[slug]['folder'], 're4-install.json')
-        if os.path.isfile(path):
-            with open(path, 'rb') as f:
-                raw = f.read()
-            manifest = json.loads(raw)
-            pak, extras = manifest['data_pak'], manifest['extras']
-            assert manifest['game'] == 'RE4GC0001'
-            assert [part['index'] for part in pak['parts']] == list(range(1, 7))
-            assert sum(part['part_bytes'] for part in pak['parts']) == pak['bytes']
-            digest = hashlib.sha256(raw).hexdigest()
-            filename = 're4-install-' + digest[:16] + '.json'
-            with open(os.path.join(out_dir, filename), 'wb') as f:
-                f.write(raw)
-            old = re4['downloads']
-            vpk = next(d for d in old if d['tipo'] == 'vpk')
-            fallback = next(d for d in old if d['arquivo'] == 're4gc.zip')
-            split = dict(fallback, nome='Resident Evil 4 - Data (7 parts)', re4_mode=1,
-                         url=SITE_URL + filename, arquivo='re4-install.json',
-                         tamanho=sum(part['bytes'] for part in pak['parts']) + extras['bytes'],
-                         re4_sha256=digest)
-            # Only offer the multipart installer on supported clients.
-            re4['downloads'] = [vpk, split]
+    if re4:
+        with open(os.path.join(os.path.dirname(__file__), 're4-textures.json'), encoding='utf-8') as f:
+            manifest = json.load(f)
+        textures = manifest['textures']
+        expected = ['Textures-0-None.zip', 'Textures-1-Basic.zip', 'Textures-2-Medium.zip',
+                    'Textures-3-High.zip', 'Textures-4-Complete.zip']
+        assert manifest['format'] == 1 and manifest['game'] == 'RE4GC0001'
+        assert [p['filename'] for p in textures] == expected
+        assert [p['mode'] for p in textures] == ['remove_hd_files'] + ['extract'] * 4
+        assert [d['arquivo'] for d in re4['downloads']] == [
+            'RE4-v1.1.4.vpk', 'Data-RE4-1.1.4.zip', 'Dublagem-PTBR-RE4-1.1.4.zip']
+        data = re4['downloads'][1]
+        options = []
+        for level, pack in enumerate(textures):
+            assert type(pack['bytes']) is int and pack['bytes'] > 0
+            assert re.fullmatch(r'[a-f0-9]{64}', pack['sha256'])
+            assert pack['url'] == 'https://downloads.wolffsroom.store/v1/download/re4-textures/' + pack['filename']
+            options.append(dict(data,
+                nome=['Textures - None (Original)', 'Textures - Basic', 'Textures - Medium',
+                      'Textures - High', 'Textures - Complete'][level],
+                url=pack['url'], arquivo=pack['filename'], versao='',
+                tamanho=pack['bytes'] if level else 0, re4_mode=2 if level else 3,
+                re4_sha256=pack['sha256']))
+        re4['downloads'] += options
+        assert len(re4['downloads']) == 8  # MAX_DLS in released Vita app
+        re4['site_slug'] = slug
+        re4['slug'] = 'resident-evil-4-livearea-manual'
     with open(os.path.join(out_dir, 'store-v115.json'), 'w', encoding='utf-8') as f:
         json.dump(v115, f, ensure_ascii=False, separators=(',', ':'))
 

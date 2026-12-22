@@ -39,7 +39,11 @@ The native **Resident Evil 4 - Definitive Edition** PS Vita port, developed by C
 
 When updating an existing installation or applying the voice dubbing, select **In Store**, not LiveArea, to merge files with the installed data. Make sure you have sufficient free space.
 
-Only the VPK is available on the website. The game data and optional voice dubbing are available through the Wolff's Store app on PS Vita.
+Only the VPK is available on the website. The game data, optional voice dubbing and textures are available through the Wolff's Store app on PS Vita.
+
+## Optional textures
+
+Choose one of four HD texture levels in Wolff's Store: Basic, Medium, High or Complete. To restore the original textures, select **Textures - None (Original)**. Close the game before switching levels. The HD files are installed in ux0:data/re4gc/HD/ without reinstalling the game data or voice dubbing.
 
 ## Port features
 

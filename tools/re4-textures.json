@@ -1,0 +1,136 @@
+{
+  "format": 1,
+  "game": "RE4GC0001",
+  "textures": [
+    {
+      "filename": "Textures-0-None.zip",
+      "bytes": 7442,
+      "sha256": "fa895ae510ef0a6398636fd06a30707a4d8b7c7419997d5f6d71c22fb64c4142",
+      "mode": "remove_hd_files",
+      "entries": [
+        {
+          "path": "re4gc/HD/LEIA-ME.txt",
+          "bytes": 15522,
+          "crc32": "d23e75d4"
+        }
+      ],
+      "url": "https://downloads.wolffsroom.store/v1/download/re4-textures/Textures-0-None.zip"
+    },
+    {
+      "filename": "Textures-1-Basic.zip",
+      "bytes": 61286717,
+      "sha256": "4474445093344aea21240eb19b1c3a7d9d3a1ce0cdefbd09b847dce4df72ca73",
+      "mode": "extract",
+      "entries": [
+        {
+          "path": "re4gc/HD/hd.pak",
+          "bytes": 82995456,
+          "crc32": "c072c27b"
+        },
+        {
+          "path": "re4gc/HD/manifest.tsv",
+          "bytes": 405819,
+          "crc32": "04c66973"
+        },
+        {
+          "path": "re4gc/HD/hd.pak.sum",
+          "bytes": 5628,
+          "crc32": "b354c84c"
+        },
+        {
+          "path": "re4gc/HD/LEIA-ME.txt",
+          "bytes": 1110,
+          "crc32": "bdf20a77"
+        }
+      ],
+      "url": "https://downloads.wolffsroom.store/v1/download/re4-textures/Textures-1-Basic.zip"
+    },
+    {
+      "filename": "Textures-2-Medium.zip",
+      "bytes": 176904256,
+      "sha256": "1c831fc78d4a8adf7aef485dd15439bc8d61a5ae577e65baccc73e447cf7c8d2",
+      "mode": "extract",
+      "entries": [
+        {
+          "path": "re4gc/HD/hd.pak",
+          "bytes": 230667264,
+          "crc32": "5c56b417"
+        },
+        {
+          "path": "re4gc/HD/manifest.tsv",
+          "bytes": 769930,
+          "crc32": "af81e781"
+        },
+        {
+          "path": "re4gc/HD/hd.pak.sum",
+          "bytes": 11012,
+          "crc32": "0a186b06"
+        },
+        {
+          "path": "re4gc/HD/LEIA-ME.txt",
+          "bytes": 1100,
+          "crc32": "1dde3eb5"
+        }
+      ],
+      "url": "https://downloads.wolffsroom.store/v1/download/re4-textures/Textures-2-Medium.zip"
+    },
+    {
+      "filename": "Textures-3-High.zip",
+      "bytes": 275105523,
+      "sha256": "262dfb4056a7d2ca9cbce3c5faede6d475fb449ebf68ac8db480d60c6d5a6510",
+      "mode": "extract",
+      "entries": [
+        {
+          "path": "re4gc/HD/hd.pak",
+          "bytes": 361468160,
+          "crc32": "f7e33607"
+        },
+        {
+          "path": "re4gc/HD/manifest.tsv",
+          "bytes": 1103072,
+          "crc32": "7b9cbaaf"
+        },
+        {
+          "path": "re4gc/HD/hd.pak.sum",
+          "bytes": 15872,
+          "crc32": "a8fdeb47"
+        },
+        {
+          "path": "re4gc/HD/LEIA-ME.txt",
+          "bytes": 1114,
+          "crc32": "a080d48d"
+        }
+      ],
+      "url": "https://downloads.wolffsroom.store/v1/download/re4-textures/Textures-3-High.zip"
+    },
+    {
+      "filename": "Textures-4-Complete.zip",
+      "bytes": 357714309,
+      "sha256": "39b9184721452b098cf24cf229cd9bdc602a84046691d8e30a9d8bd591b48dbd",
+      "mode": "extract",
+      "entries": [
+        {
+          "path": "re4gc/HD/hd.pak",
+          "bytes": 494505984,
+          "crc32": "d370489e"
+        },
+        {
+          "path": "re4gc/HD/manifest.tsv",
+          "bytes": 1527034,
+          "crc32": "394d300c"
+        },
+        {
+          "path": "re4gc/HD/hd.pak.sum",
+          "bytes": 22108,
+          "crc32": "0df8c1c3"
+        },
+        {
+          "path": "re4gc/HD/LEIA-ME.txt",
+          "bytes": 1069,
+          "crc32": "379b78a6"
+        }
+      ],
+      "url": "https://downloads.wolffsroom.store/v1/download/re4-textures/Textures-4-Complete.zip"
+    }
+  ]
+}
