@@ -37,7 +37,7 @@ The native **Resident Evil 4 - Definitive Edition** PS Vita port, developed by C
 2. Open this post in Wolff's Store on your PS Vita and download **Resident Evil 4 - Data v1.1.4**. The files are extracted to ux0:data/re4gc/.
 3. Optionally, install the **Brazilian Portuguese voice dubbing** after the game data. This package adds the voice files to ux0:data/re4gc/langs/ptb/audio/bgm/ without removing the other existing game files.
 
-When updating an existing installation or applying the voice dubbing, select **In Store**, not LiveArea, to merge files with the installed data. Make sure you have sufficient free space.
+The Data download uses the Store's special installer: seven archives are downloaded and verified automatically, avoiding the Vita's large-ZIP extraction limit. You do not need to download or extract the parts manually. Use the latest Wolff's Store version. When applying the voice dubbing, select **In Store**, not LiveArea, to merge the files with installed data. Make sure you have sufficient free space.
 
 Only the VPK is available on the website. The game data, optional voice dubbing and textures are available through the Wolff's Store app on PS Vita.
 

@@ -507,6 +507,44 @@ def write_store(posts, order, feat, groups, out_dir):
         assert [d['arquivo'] for d in re4['downloads']] == [
             'RE4-v1.1.4.vpk', 'Data-RE4-1.1.4.zip', 'Dublagem-PTBR-RE4-1.1.4.zip']
         data = re4['downloads'][1]
+        # The generic Vita libzip opener cannot reliably seek within the
+        # 2.7 GB full ZIP. Use the released app's verified six-part installer,
+        # preserving its legacy slug dispatch and eight-entry catalog limit.
+        with open(os.path.join(os.path.dirname(__file__), 're4-data-v114.json'), 'rb') as f:
+            raw = f.read()
+        split = json.loads(raw)
+        pak, extras = split['data_pak'], split['extras']
+        parts, entries = pak['parts'], extras['entries']
+        assert split['format'] == 1 and split['game'] == 'RE4GC0001'
+        assert pak['path'] == 're4gc/data.pak' and 0 < pak['bytes'] <= 2**32
+        assert re.fullmatch(r'[a-f0-9]{64}', pak['sha256'])
+        assert len(parts) == 6 and [p['index'] for p in parts] == list(range(1, 7))
+        assert sum(p['part_bytes'] for p in parts) == pak['bytes']
+        assert 0 < len(entries) < 32
+        assert len({e['path'] for e in entries}) == len(entries)
+        for i, part in enumerate(parts, 1):
+            assert 0 < part['part_bytes'] <= 512 * 1024 * 1024
+            assert part['member'] == f're4gc/.wolffs-parts/data.pak.part{i:02}'
+            assert re.fullmatch(r'[a-f0-9]{64}', part['part_sha256'])
+        for item in parts + [extras]:
+            assert 0 < item['bytes'] < 2**31
+            assert re.fullmatch(r'[a-f0-9]{64}', item['sha256'])
+            assert item['direct_url'] == 'https://downloads.wolffsroom.store/v1/download/re4-v114-data/' + item['filename']
+        for entry in entries:
+            path = entry['path']
+            assert path.startswith('re4gc/') and len(path) < 240
+            assert not path.startswith(('re4gc/card/', 're4gc/HD/'))
+            assert '..' not in path and ':' not in path and chr(92) not in path
+            assert 0 <= entry['bytes'] <= 2**32
+        digest = hashlib.sha256(raw).hexdigest()
+        filename = 're4-install-v114-' + digest[:16] + '.json'
+        with open(os.path.join(out_dir, filename), 'wb') as f:
+            f.write(raw)
+        re4['downloads'][1] = dict(data,
+            nome='Resident Evil 4 - Data v1.1.4 (7 parts)',
+            url=SITE_URL + filename, arquivo='re4-install.json',
+            tamanho=sum(p['bytes'] for p in parts) + extras['bytes'],
+            re4_mode=1, re4_sha256=digest)
         options = []
         for level, pack in enumerate(textures):
             assert type(pack['bytes']) is int and pack['bytes'] > 0

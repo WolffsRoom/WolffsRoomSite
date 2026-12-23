@@ -28,7 +28,8 @@ class RE4TextureCatalog(unittest.TestCase):
             self.assertTrue(p['destaque'])
             downloads=p['downloads']
             self.assertEqual(len(downloads),8)
-            self.assertEqual([d['arquivo'] for d in downloads[:3]],['RE4-v1.1.4.vpk','Data-RE4-1.1.4.zip','Dublagem-PTBR-RE4-1.1.4.zip'])
+            self.assertEqual([d['arquivo'] for d in downloads[:3]],['RE4-v1.1.4.vpk','re4-install.json','Dublagem-PTBR-RE4-1.1.4.zip'])
+            self.assertEqual(downloads[1]['re4_mode'],1)
             self.assertEqual([d['re4_mode'] for d in downloads[3:]],[3,2,2,2,2])
             for idx,(entry,pack) in enumerate(zip(downloads[3:],packs)):
                 self.assertEqual(entry['arquivo'],pack['filename'])

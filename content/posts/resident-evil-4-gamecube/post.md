@@ -83,7 +83,7 @@ O port nativo de **Resident Evil 4 - Definitive Edition** para PS Vita, desenvol
 2. Na Wolff's Store do PS Vita, abra o post e baixe o pacote **Resident Evil 4 - Data v1.1.4**. Os arquivos serão extraídos para ux0:data/re4gc/.
 3. Caso queira, instale a **Dublagem PT-BR** após os dados do jogo. O pacote adiciona os arquivos de voz em ux0:data/re4gc/langs/ptb/audio/bgm/, sem apagar os demais arquivos da pasta do jogo.
 
-Para atualizar uma instalação existente ou aplicar a dublagem, selecione **Na Loja** (In Store), e não LiveArea, para mesclar arquivos com os dados já instalados. Tenha espaço livre suficiente no cartão.
+Os dados utilizam uma instalação especial na Store: sete arquivos são baixados e verificados automaticamente, evitando o limite do extrator de ZIPs grandes do Vita. Não é necessário baixar ou extrair as partes manualmente. Use a versão mais recente da Wolff's Store. Para aplicar a dublagem, selecione **Na Loja** (In Store), e não LiveArea, para mesclar os arquivos com os dados já instalados. Tenha espaço livre suficiente no cartão.
 
 O site disponibiliza somente o VPK. Os dados, a dublagem e as texturas opcionais estão disponíveis pelo aplicativo Wolff's Store no PS Vita.
 
