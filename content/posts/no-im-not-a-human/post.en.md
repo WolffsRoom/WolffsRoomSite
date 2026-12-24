@@ -13,7 +13,7 @@ ficha:
   Development: Wolff's Room
   Status: Closed beta · Key and Wi-Fi required
 links:
-  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NoNotHuman-Vita-v0.20-ExternalData.vpk
+  Download VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.20-bootfix1/NoNotHuman-Vita-v0.20-ExternalData.vpk
   Download data: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   Project GitHub: https://github.com/WolffsRoom/NotHumanVita
