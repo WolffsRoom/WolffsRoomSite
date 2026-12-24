@@ -901,6 +901,7 @@ class Component extends DCLogic {
       closeLabel: en ? 'Close' : 'Fechar',
       openVita: function () { self.beep('open'); self.setState({ vitaOpen: true, vitaFiles: false, qrOpen: false, sndMenu: false }); },
       openVitaFiles: function () { self.beep('open'); self.setState({ vitaOpen: true, vitaFiles: true, qrOpen: false, sndMenu: false }); },
+      downloadNotHumanData: function () { self.beep('open'); return confirmNotHumanDataDownload(en); },
       closeVita: function () {
         self.beep('back');
         self.setState({ vitaOpen: false, vitaFiles: false, qrOpen: false });
@@ -970,6 +971,15 @@ class Component extends DCLogic {
   function storeDownloadRequested() {
     return new URLSearchParams(location.search).get('download') === 'store';
   }
+  function confirmNotHumanDataDownload(en) {
+    var warning = en
+      ? "Closed beta: playing requires a valid Wolff's Store Key and Wi-Fi. Downloading these files does not grant beta access.\n\nGame data: about 558 MB to download, 1.42 GB extracted. Extract into ux0:data to create ux0:data/NotHuman/Media. You only need this package on the first installation or when a new baseline is required.\n\nContinue with the data download?"
+      : "Beta fechada: para jogar, é preciso ter uma Key válida da Wolff's Store e Wi-Fi. Baixar estes arquivos não concede acesso à Beta.\n\nDados: cerca de 558 MB para baixar e 1,42 GB extraídos. Extraia em ux0:data, formando ux0:data/NotHuman/Media. Este pacote só é necessário na primeira instalação ou quando uma nova base for exigida.\n\nContinuar com o download dos dados?";
+    if (!window.confirm(warning)) return false;
+    window.location.assign('https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip');
+    return true;
+  }
+
   function stateFromHash() {
     var h = decodeURIComponent((location.hash || '').slice(1));
     if (!h) {

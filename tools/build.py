@@ -789,7 +789,11 @@ def article(p0, lang):
             youtube_download = p['slug'] == 'youtube-on-vita' and lab in ('YouTube', 'YouTube Lite')
             st = ('background: #ffffff; color: #0b0b0b; border: 4px solid #ffffff'
                   if i == 0 else 'background: #0b0b0b; color: #ffffff; border: 4px solid #8a8a8a')
-            if url in ('#store-data', '#store-textures'):
+            if p['slug'] == 'no-im-not-a-human' and url == 'https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip':
+                download_links += (f'<button class="wr-btn" type="button" data-act="downloadNotHumanData" data-hover="hov" '
+                                   f'style="min-height:48px;box-sizing:border-box;padding:12px 14px;{st};text-align:center;'
+                                   f'{DF}font-size:16px;line-height:1.6;text-transform:uppercase;cursor:pointer">{e(lab)}</button>\n')
+            elif url in ('#store-data', '#store-textures'):
                 download_links += (f'<button class="wr-btn" type="button" data-act="openVitaFiles" data-hover="hov" '
                                    f'style="min-height:48px;box-sizing:border-box;padding:12px 14px;{st};text-align:center;'
                                    f'{DF}font-size:16px;line-height:1.6;text-transform:uppercase;cursor:pointer">{e(lab)}</button>\n')

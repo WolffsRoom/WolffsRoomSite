@@ -26,7 +26,10 @@ ficha:
   Engine: Unity 2018.2.19f1 / IL2CPP (PSP2)
   Title ID: NHVT00001
   Desenvolvimento: Wolff's Room
-  Status: Beta fechada · Sem lançamento público
+  Status: Beta fechada · Key e Wi-Fi obrigatórios
+links:
+  Baixar VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NoNotHuman-Vita-v0.20-ExternalData.vpk
+  Baixar dados: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   GitHub do projeto: https://github.com/WolffsRoom/NotHumanVita
   Jogo original (Steam): https://store.steampowered.com/app/3180070/No_Im_not_a_Human/
@@ -40,18 +43,20 @@ O port nativo está em beta fechada, com a exploração em primeira pessoa, as c
 
 ## Beta fechada — acesso restrito
 
-**Esta é uma Beta fechada, exclusiva para testers autorizados. O download e a execução exigem uma Key válida da Wolff's Store e conexão Wi-Fi. Instalar ou receber os arquivos de outra pessoa não concede acesso.**
+**Esta é uma Beta fechada, exclusiva para testers autorizados. O VPK e os dados podem ser baixados pelo site. Para jogar, é necessário ter uma Key válida da Wolff's Store e conexão Wi-Fi. Instalar ou receber os arquivos de outra pessoa não concede acesso.**
 
 ## Instalação e atualizações
 
 Use a **Wolff's Store v1.3.30 ou mais recente**, entre com seu acesso Beta e abra este projeto. Na seção **BETA TESTING**, escolha **Instalar / Atualizar**. A Store prepara os dados necessários antes de instalar o jogo. Mantenha a Store aberta até concluir.
 
-Os dois arquivos ficam disponíveis apenas aos testers autorizados:
+O site oferece estes dois arquivos para instalação manual:
 
 - **VPK do aplicativo:** `NoNotHuman-Vita-v0.20-ExternalData.vpk`, aproximadamente **35 MB**.
 - **Dados do jogo:** `NotHuman_Data.zip`, aproximadamente **558 MB** de download, instalado em `ux0:data/NotHuman/Media`.
 
-Os dados são baixados e extraídos na primeira instalação. **Nas atualizações compatíveis, a Store mantém os dados e baixa somente o VPK novo.** Quando necessário, o jogo aplica os arquivos de atualização incluídos no VPK antes de iniciar. Uma mudança futura do pacote-base poderá exigir novos dados; isso será indicado nas notas da Beta.
+Para instalar manualmente, extraia `NotHuman_Data.zip` em `ux0:data`, formando `ux0:data/NotHuman/Media`, e instale o VPK. O botão **Baixar dados** mostra o aviso de Beta fechada e armazenamento antes de iniciar o download.
+
+Pela Wolff's Store, os dados são baixados e extraídos na primeira instalação. **Nas atualizações compatíveis, a Store mantém os dados e baixa somente o VPK novo.** Quando necessário, o jogo aplica os arquivos de atualização incluídos no VPK antes de iniciar. Uma mudança futura do pacote-base poderá exigir novos dados; isso será indicado nas notas da Beta.
 
 Não apague `ux0:data/NotHuman`. Os dados descompactados ocupam cerca de **1,42 GB**, além do aplicativo; a primeira instalação também precisa de espaço temporário para o ZIP. Os saves e a credencial da Wolff's Store permanecem em seus locais atuais.
 
@@ -65,7 +70,7 @@ O projeto utiliza Unity 2018.2.19f1 e IL2CPP para PSP2. Os controles, a interfac
 
 Os testes no hardware real continuam, com foco em desempenho, estabilidade e validação da campanha e dos finais. As imagens mostram o progresso atual do projeto. A última captura contém spoiler.
 
-**Ainda não existe lançamento público nem previsão de lançamento definida.**
+**Os arquivos de teste estão disponíveis para download. O acesso ao jogo continua restrito à Beta fechada, sem previsão de lançamento aberto.**
 
 ## Créditos
 
