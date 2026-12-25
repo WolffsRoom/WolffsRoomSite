@@ -28,7 +28,7 @@ ficha:
   Desenvolvimento: Wolff's Room
   Status: Beta fechada · Key e Wi-Fi obrigatórios
 links:
-  Baixar VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.20-bootfix1/NoNotHuman-Vita-v0.20-ExternalData.vpk
+  Baixar VPK: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NoNotHuman-Vita-Beta.vpk
   Baixar dados: https://downloads.wolffsroom.store/v1/download/nothuman/0.20/NotHuman_Data.zip
 fontes:
   GitHub do projeto: https://github.com/WolffsRoom/NotHumanVita
@@ -47,11 +47,11 @@ O port nativo está em beta fechada, com a exploração em primeira pessoa, as c
 
 ## Instalação e atualizações
 
-Use a **Wolff's Store v1.3.32 ou mais recente** e abra este projeto. **Baixar VPK** instala somente o aplicativo; **Baixar dados** prepara somente os dados. Para a instalação automática, escolha **Instalar / Atualizar jogo**: a Store prepara os dados necessários antes de instalar o VPK. Mantenha a Store aberta até concluir.
+Use a **Wolff's Store v1.3.33 ou mais recente** e abra este projeto. **Baixar VPK** instala somente o aplicativo; **Baixar dados** prepara somente os dados. Para a instalação automática, escolha **Instalar / Atualizar jogo**: a Store prepara os dados necessários antes de instalar o VPK. Mantenha a Store aberta até concluir.
 
 O site oferece estes dois arquivos para instalação manual:
 
-- **VPK do aplicativo:** `NoNotHuman-Vita-v0.20-ExternalData.vpk`, aproximadamente **35 MB**.
+- **VPK do aplicativo:** `NoNotHuman-Vita-Beta.vpk`, aproximadamente **35 MB**.
 - **Dados do jogo:** `NotHuman_Data.zip`, aproximadamente **558 MB** de download, instalado em `ux0:data/NotHuman/Media`.
 
 Para instalar manualmente, extraia `NotHuman_Data.zip` em `ux0:data`, formando `ux0:data/NotHuman/Media`, e instale o VPK. O botão **Baixar dados** mostra o aviso de Beta fechada e armazenamento antes de iniciar o download.
