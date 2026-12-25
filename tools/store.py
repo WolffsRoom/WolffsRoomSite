@@ -355,6 +355,43 @@ def _save(img, pixel, folder, base, out_dir):
 
 # ------------------------------------------------------------------ export
 
+def write_modern_catalog(catalog, out_dir):
+    """WebP only for clients with a decoder; never change legacy catalogs.
+
+    Keep PNG/JPEG whenever it is smaller. Hash names preserve immutable cache
+    behavior and identical URLs are transcoded only once per build.
+    """
+    import copy
+    modern = copy.deepcopy(catalog)
+    converted = {}
+    for post in modern['posts']:
+        def image(rel):
+            if not rel:
+                return rel
+            if rel in converted:
+                return converted[rel]
+            source = os.path.join(out_dir, rel)
+            with Image.open(source) as original:
+                buf = io.BytesIO()
+                original.convert('RGBA').save(buf, 'WEBP', lossless=bool(post.get('pixel')),
+                                              quality=88, method=6)
+            data = buf.getvalue()
+            result = rel
+            if len(data) < os.path.getsize(source):
+                name = 'image-' + hashlib.sha1(data).hexdigest()[:12] + '.webp'
+                result = os.path.dirname(rel) + '/' + name
+                with open(os.path.join(out_dir, result), 'wb') as f:
+                    f.write(data)
+            converted[rel] = result
+            return result
+        for key in ('capa', 'icone_download'):
+            if post.get(key):
+                post[key] = image(post[key])
+        post['capturas'] = [image(rel) for rel in post.get('capturas', [])]
+    with open(os.path.join(out_dir, 'store-v134.json'), 'w', encoding='utf-8') as f:
+        json.dump(modern, f, ensure_ascii=False, separators=(',', ':'))
+
+
 def _texts(src):
     blocks = []
     for s in src.get('secs') or []:
@@ -562,6 +599,7 @@ def write_store(posts, order, feat, groups, out_dir):
         re4['slug'] = 'resident-evil-4-livearea-manual'
     with open(os.path.join(out_dir, 'store-v115.json'), 'w', encoding='utf-8') as f:
         json.dump(v115, f, ensure_ascii=False, separators=(',', ':'))
+    write_modern_catalog(v115, out_dir)
 
     nd = sum(len(i['downloads']) for i in items)
     v1_nd = sum(len(i['downloads']) for i in v1['posts'])
