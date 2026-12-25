@@ -32,7 +32,7 @@ The native port is currently in closed beta, bringing first-person exploration, 
 
 ## Installation and updates
 
-Use **Wolff's Store v1.3.31 or newer**, sign in with your beta access, and open this project. In **BETA TESTING**, select **Install / Update**. The Store prepares the required data before installing the game. Keep the Store open until installation finishes.
+Use **Wolff's Store v1.3.32 or newer** and open this project. **Download VPK** installs only the application; **Download data** prepares only the game data. For automatic installation, select **Install / Update game**: the Store prepares the required data before installing the VPK. Keep the Store open until installation finishes.
 
 The website offers these two files for manual installation:
 

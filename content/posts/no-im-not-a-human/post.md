@@ -47,7 +47,7 @@ O port nativo está em beta fechada, com a exploração em primeira pessoa, as c
 
 ## Instalação e atualizações
 
-Use a **Wolff's Store v1.3.31 ou mais recente**, entre com seu acesso Beta e abra este projeto. Na seção **BETA TESTING**, escolha **Instalar / Atualizar**. A Store prepara os dados necessários antes de instalar o jogo. Mantenha a Store aberta até concluir.
+Use a **Wolff's Store v1.3.32 ou mais recente** e abra este projeto. **Baixar VPK** instala somente o aplicativo; **Baixar dados** prepara somente os dados. Para a instalação automática, escolha **Instalar / Atualizar jogo**: a Store prepara os dados necessários antes de instalar o VPK. Mantenha a Store aberta até concluir.
 
 O site oferece estes dois arquivos para instalação manual:
 
