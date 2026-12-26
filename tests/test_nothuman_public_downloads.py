@@ -7,6 +7,8 @@ import build
 
 BASE='https://downloads.wolffsroom.store/v1/download/nothuman/0.20/'
 
+VPK='https://downloads.wolffsroom.store/v1/download/nothuman/0.21-beta/NoNotHuman-Vita-Beta.vpk'
+
 class Links(HTMLParser):
     def __init__(self):super().__init__();self.anchors=[];self.buttons=[]
     def handle_starttag(self,tag,attrs):
@@ -18,10 +20,10 @@ class NotHumanDownloads(unittest.TestCase):
     def test_bilingual_post_has_public_files_and_guarded_data_button(self):
         post=build.load_post('no-im-not-a-human')
         for links in [post['links'],post['en']['links']]:
-            self.assertIn(BASE+'NoNotHuman-Vita-Beta.vpk',[u for _,u in links])
+            self.assertIn(VPK,[u for _,u in links])
             self.assertIn(BASE+'NotHuman_Data.zip',[u for _,u in links])
         parsed=Links();parsed.feed(build.detail(post))
-        self.assertEqual(sum(x.get('href')==BASE+'NoNotHuman-Vita-Beta.vpk' for x in parsed.anchors),2)
+        self.assertEqual(sum(x.get('href')==VPK for x in parsed.anchors),2)
         self.assertFalse(any(x.get('href')==BASE+'NotHuman_Data.zip' for x in parsed.anchors))
         self.assertEqual(sum(x.get('data-act')=='downloadNotHumanData' for x in parsed.buttons),2)
         # Public website links must not replace the Store's coordinated beta installer.
